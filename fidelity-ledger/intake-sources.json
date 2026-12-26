@@ -1,0 +1,56 @@
+{
+  "sources": [
+    {
+      "id": "suchman-human-machine-reconfigurations",
+      "reading_id": "suchman-human-machine-reconfigurations",
+      "title": "Human–Machine Reconfigurations: Plans and Situated Actions — Lucy Suchman",
+      "edition": "Cambridge University Press, second edition, ©2007, first print publication listed as 2006",
+      "language": "English",
+      "written_language": "English",
+      "raw_sha256": "33a38018c3d21e40e6807de4c901227f1b049cb5b0a74612a706ea997c81bc2c",
+      "original_sha256": "694f3b0bb3447f7509cc2811234bfd194eb2c47df942e4511292bc82ff2e69cf",
+      "original_format": "PDF",
+      "reference": "references/reference-suchman-human-machine-reconfigurations.md",
+      "reference_sha256": "b34b9ce81b6b0066c433c09e5438132fcb51808e6e1048e84d5bcf2fd6304e3f",
+      "lines": 3961,
+      "bytes": 805189,
+      "tokens": 3041,
+      "heading_tokens": 133
+    },
+    {
+      "id": "booth-craft-of-research",
+      "reading_id": "booth-craft-of-research",
+      "title": "The Craft of Research — Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams, Joseph Bizup and William T. FitzGerald",
+      "edition": "University of Chicago Press, fifth edition, 2024",
+      "language": "English",
+      "written_language": "English",
+      "raw_sha256": "91284f4229882e4f43db5505b1c336aaa9b89f25c8b38a500031fd2efd5035e5",
+      "original_sha256": "343e27dc1bebdb8a22007dd6b7ec67d6cd881293629552893df40a80989be39d",
+      "original_format": "EPUB",
+      "reference": "references/reference-booth-craft-of-research.md",
+      "reference_sha256": "55ba673d722ba891a5a3c1df278e2798279abe41455b62ebbe9434f15ce2d387",
+      "lines": 6131,
+      "bytes": 693804,
+      "tokens": 3169,
+      "heading_tokens": 152
+    },
+    {
+      "id": "yin-case-study-research",
+      "reading_id": "yin-case-study-research",
+      "title": "Case Study Research and Applications: Design and Methods — Robert K. Yin",
+      "edition": "SAGE Publications, sixth edition, ©2018",
+      "language": "English",
+      "written_language": "English",
+      "raw_sha256": "279e4cfb8d5761ff5db9d332900477e12f0a5a3f3b049c4c051a15ac86c9f035",
+      "original_sha256": "175f29c042b296535c47205b52e6ab52dee9c30926128ab64eabc6c7bd25ee2c",
+      "original_format": "EPUB",
+      "reference": "references/reference-yin-case-study-research.md",
+      "reference_sha256": "2e61e57238cecd6068d0e8b857c3c092e9bd3d74e46ad5444bbc3ba4a8f08998",
+      "lines": 7613,
+      "bytes": 990153,
+      "tokens": 3494,
+      "heading_tokens": 158
+    }
+  ],
+  "scope": "Three new English study references. Hashes cover Markdown inputs, companion originals and finished references. Script-density token estimates include headings, edition information and locators. Heading counts are a subset."
+}

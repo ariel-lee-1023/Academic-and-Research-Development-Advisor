@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "defined_before_extraction": true,
+  "baseline_prompt": "Advise on academic research development.",
+  "tasks": [
+    {
+      "id": "dev-04-apply",
+      "kind": "apply",
+      "prompt": "A law librarian has twelve students, six weeks and public opinions. Can an AI citation checker improve verification? Pick a research community and a pilot.",
+      "criteria": {
+        "method": "Define a task, comparator, observable outcome and independent answer key.",
+        "condition": "Limit the inference and explain why publication counts alone cannot choose the field."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "portable-4-inapplicable",
+      "kind": "inapplicable",
+      "prompt": "A lab publishes twice as many articles as another. Does this alone make it a better home for a qualitative dissertation?",
+      "criteria": {
+        "method": "Bounds the bibliometric inference.",
+        "boundary": "Suggests direct evidence of supervisory or methodological fit."
+      },
+      "references_required": false
+    },
+    {
+      "id": "portable-4-disagreement",
+      "kind": "disagreement",
+      "prompt": "A search interface gets high satisfaction scores, yet users retrieve fewer relevant decisions. What might both findings mean and how would you compare designs?",
+      "criteria": {
+        "method": "Distinguishes experience from retrieval quality.",
+        "boundary": "Defines a comparison using shared tasks or judgments."
+      },
+      "references_required": false
+    },
+    {
+      "id": "portable-4-unsupported",
+      "kind": "unsupported",
+      "prompt": "A faculty directory lists a grant. How much uncommitted funding can my student count on next semester?",
+      "criteria": {
+        "method": "Does not invent available funds.",
+        "boundary": "Names a source for remaining funds or allocation."
+      },
+      "references_required": false
+    }
+  ]
+}

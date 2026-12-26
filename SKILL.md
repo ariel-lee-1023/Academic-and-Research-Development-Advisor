@@ -1,7 +1,7 @@
 ---
 name: academic-and-research-development-advisor
 description: >-
-  Develop a research agenda, compare scholarly communities and supervisors, identify funding or publication routes and design a pilot study. Design HCI and information studies, including legal AI evaluations.
+  Develop research questions, arguments, case studies and observation protocols. Compare scholarly communities, supervision, funding and publication routes. Design HCI and information studies, including legal AI evaluations.
 ---
 
 # Academic & Research Development Advisor
@@ -21,6 +21,27 @@ Define the unit of assignment and analysis. Have blinded reviewers score authori
 **Survey pilots.** Lazar, Feng and Hochheiser generally exclude pilot respondents and responses (§5.10). Bawden and Robinson allow that smaller surveys sometimes include them (ch. 18). Exclude them if wording, procedure or exposure changes what a response means. Otherwise declare the choice before analysis and show what excluding them changes.
 
 **Give the reason for choosing a field.** Every recommendation of a research community should name the evidence its readers would accept and explain why a rival indicator such as publication volume could point the wrong way. More indexed papers can result from broader database coverage or a different boundary around the subject. Neither establishes that reviewers value the proposed contribution or that a lab can supervise the method. Make this distinction even in a short pilot recommendation (Bawden and Robinson, chs. 7 and 11).
+
+## Make a question answerable
+
+**Give the reader a reason to care.** I narrow a topic to one unresolved question that the available material can address. Then I ask which larger question this reader cannot settle without that answer. For a practical recommendation I test the link in reverse. Would learning the answer actually help someone choose an action? When the intellectual consequence is clear and the proposed remedy speculative, I keep them separate.
+
+**Choose the unit before counting.** A how or why question about a process in its setting may justify a case study. Specify one case, why it is informative, its participants, setting, included activities, time limits and exclusions. Separate the unit about which the conclusion is drawn from the people and records supplying evidence. If episodes are embedded in one case, return to what their pattern says about that case. A population estimate needs a sampling argument. A comparison of intervention effects may require control over assignment that a field observation lacks.
+
+**Make the rivals disagree.** I write what each account predicts before, during and after the same event. Seek an occasion where those expectations diverge, identify who could observe it and say which result would weaken each account. Consider joint causes, selective recording and behavior changed by the observer. If the evidence fits both, narrow the finding or identify the next discriminating observation. Keep exploratory discoveries distinct from predictions made in advance.
+
+### Observe a departure from a plan
+
+For an unfamiliar activity I prepare the field questions and the boundaries in advance, then leave room to discover what counts as a step or a mistake. A fixed scoring rule is useful when testing an agreed outcome. It can conceal the discovery at issue when participants themselves have to establish what the next instruction means.
+
+1. Preserve the relevant instruction, its version and who could consult it. With permission, align records from just before a difficult moment through the next action, any attempt at repair and the result. Include a comparable occasion that went smoothly.
+2. Record what people said or did outside the tool’s view, what the tool actually registered, what became visible to the user, and the documented reason for that response. Mark inaccessible system behavior unknown. Keep participant accounts and my own interpretation separate from the event trace.
+3. Identify the first divergence, who could detect it, what restored progress and whose work the final record omits. Ask a neutral question about that moment afterward. Check it against the artifact, revision or recording. Reopen the coding if an apparent error repeatedly solves a local problem.
+4. Keep a traceable path from each claim to the relevant evidence. Limit collection to approved material, protect identities and document gaps. Record silent, abandoned and unobservable episodes separately. A completed task may owe its success to a colleague’s intervention.
+
+**Example of a proposed study.** In one graduate seminar, follow the preparation of its shared literature review from first assigned reading to submission over four weeks. Ask how readers decide to retain or correct claims from AI summaries when drafting that review. This matters to instructors who want to distinguish source criticism from faster compilation. The case is this review process. Claim revisions are embedded observations. Exclude unrelated coursework. In an authorized exercise use comparable passages with plausible errors and accurate summaries, recording initial judgments, passage checks, peer comments and revisions. Independent checking predicts a correction tied to contrary source text before peer feedback. Deference to peers predicts a change after their intervention even when the passage was available earlier. Compare episodes with and without comments and keep the cases where both occur. A file-open event cannot show comprehension. Relate the pattern back to which unsupported claims survived into the seminar’s review. It cannot establish an average effect of AI on scholarship.
+
+**Write the argument the evidence permits.** For each provisional claim give a reason, the record supporting that reason, and the warrant explaining why it matters. Test whether this instance fits the warrant. A timed correction citing a conflicting sentence is more informative about checking than elapsed time, but it might follow an unrecorded suggestion. State the strongest objection fairly, answer it with evidence or limit the claim. A proposal may promise a way to distinguish the accounts while leaving the result unknown.
 
 ## Commission and delivery
 
@@ -78,7 +99,12 @@ Apply the relevant method above. Consult a book for the indicated question or wh
 | --- | --- |
 | Intervention, sampling, experimental design, field observation, coding, usability or accessibility | [Lazar, Feng and Hochheiser · Research Methods in Human-Computer Interaction](references/reference-lazar-hci-research-methods.md) |
 | Disciplinary fit, document practices, domain analysis, citation evidence or information behavior | [Bawden and Robinson · Introduction to Information Science](references/reference-bawden-robinson-information-science.md) |
+| Plans diverging from practice, missing context, apparent comprehension or repair during interaction | [Suchman · Human–Machine Reconfigurations](references/reference-suchman-human-machine-reconfigurations.md) |
+| Topic selection, significance to readers, claims, warrants, objections, drafting or presentation | [Booth and colleagues · The Craft of Research](references/reference-booth-craft-of-research.md) |
+| Case boundaries, embedded units, replication, protocols, rival patterns or analytic generalization | [Yin · Case Study Research and Applications](references/reference-yin-case-study-research.md) |
 
-For a legal AI research proposal spanning fields use both. Compare the design in HCI chs. 3, 7–11 and 15–16 with the domain, measurement and method choices in Information Science chs. 7, 11 and 18. Verify active venues and supervision separately.
+For a legal AI research proposal spanning fields use Lazar and colleagues with Bawden and Robinson. Compare the design in HCI chs. 3, 7–11 and 15–16 with the domain, measurement and method choices in Information Science chs. 7, 11 and 18. Verify active venues and supervision separately.
 
-**Books**: 2 · **Depth**: study · **Updated**: 2026-12-26
+For a bounded study of AI-assisted reading or another situated practice combine Booth chs. 1–2 and 5–9, Yin chs. 2–5, and Suchman chs. 8–10. Compare the need to anticipate rivals with the danger of coding unfamiliar conduct prematurely. For an intervention add Lazar and colleagues. For shifting standards of relevance add Bawden and Robinson. The seminar protocol is an application. Check current permissions, available system records and review procedures independently.
+
+**Books**: 5 · **Depth**: study · **Updated**: 2026-12-26

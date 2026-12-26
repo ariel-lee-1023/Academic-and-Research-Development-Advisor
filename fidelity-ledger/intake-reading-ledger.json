@@ -1,0 +1,4960 @@
+{
+  "sources": {
+    "suchman-human-machine-reconfigurations": {
+      "lines": 3961,
+      "output_budget": 3000
+    },
+    "booth-craft-of-research": {
+      "lines": 6131,
+      "output_budget": 3200
+    },
+    "yin-case-study-research": {
+      "lines": 7613,
+      "output_budget": 3300
+    }
+  },
+  "reads": [
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1,
+      "end": 105,
+      "tokens": 2320,
+      "reason": "structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 249,
+      "end": 249,
+      "tokens": 22,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 259,
+      "end": 259,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 261,
+      "end": 261,
+      "tokens": 33,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 281,
+      "end": 281,
+      "tokens": 47,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 299,
+      "end": 299,
+      "tokens": 58,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 307,
+      "end": 307,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 309,
+      "end": 309,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 315,
+      "end": 315,
+      "tokens": 40,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 323,
+      "end": 323,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 329,
+      "end": 329,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 339,
+      "end": 339,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 377,
+      "end": 377,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 383,
+      "end": 383,
+      "tokens": 56,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 431,
+      "end": 431,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 433,
+      "end": 433,
+      "tokens": 36,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 469,
+      "end": 469,
+      "tokens": 38,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 511,
+      "end": 511,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 553,
+      "end": 553,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 558,
+      "end": 558,
+      "tokens": 35,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 580,
+      "end": 580,
+      "tokens": 54,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 626,
+      "end": 626,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 668,
+      "end": 668,
+      "tokens": 23,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 692,
+      "end": 692,
+      "tokens": 39,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 758,
+      "end": 758,
+      "tokens": 25,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 762,
+      "end": 762,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 774,
+      "end": 774,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 776,
+      "end": 776,
+      "tokens": 40,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 784,
+      "end": 784,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 802,
+      "end": 802,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 806,
+      "end": 806,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 818,
+      "end": 818,
+      "tokens": 32,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 858,
+      "end": 858,
+      "tokens": 29,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 900,
+      "end": 900,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 908,
+      "end": 908,
+      "tokens": 36,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 910,
+      "end": 910,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 918,
+      "end": 918,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 920,
+      "end": 920,
+      "tokens": 9,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 930,
+      "end": 930,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 932,
+      "end": 932,
+      "tokens": 29,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 942,
+      "end": 942,
+      "tokens": 8,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 948,
+      "end": 948,
+      "tokens": 54,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 990,
+      "end": 990,
+      "tokens": 8,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1000,
+      "end": 1000,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1016,
+      "end": 1016,
+      "tokens": 55,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1080,
+      "end": 1080,
+      "tokens": 57,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1106,
+      "end": 1106,
+      "tokens": 53,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1183,
+      "end": 1183,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1237,
+      "end": 1237,
+      "tokens": 39,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1257,
+      "end": 1257,
+      "tokens": 38,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1281,
+      "end": 1281,
+      "tokens": 60,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1359,
+      "end": 1359,
+      "tokens": 54,
+      "reason": "plans, repair and accountability · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1394,
+      "end": 1394,
+      "tokens": 67,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1396,
+      "end": 1396,
+      "tokens": 58,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1400,
+      "end": 1400,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1408,
+      "end": 1408,
+      "tokens": 74,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1418,
+      "end": 1418,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1428,
+      "end": 1428,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1442,
+      "end": 1442,
+      "tokens": 51,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1444,
+      "end": 1444,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1452,
+      "end": 1452,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1458,
+      "end": 1458,
+      "tokens": 61,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1460,
+      "end": 1460,
+      "tokens": 6,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1462,
+      "end": 1462,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1468,
+      "end": 1468,
+      "tokens": 8,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1476,
+      "end": 1476,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1482,
+      "end": 1482,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1486,
+      "end": 1486,
+      "tokens": 66,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1488,
+      "end": 1488,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1498,
+      "end": 1498,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1500,
+      "end": 1500,
+      "tokens": 54,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1508,
+      "end": 1508,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1510,
+      "end": 1510,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1518,
+      "end": 1518,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1520,
+      "end": 1520,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1526,
+      "end": 1526,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1540,
+      "end": 1540,
+      "tokens": 59,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1544,
+      "end": 1544,
+      "tokens": 63,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1546,
+      "end": 1546,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1552,
+      "end": 1552,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1560,
+      "end": 1560,
+      "tokens": 29,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1562,
+      "end": 1562,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1564,
+      "end": 1564,
+      "tokens": 59,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1574,
+      "end": 1574,
+      "tokens": 41,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1576,
+      "end": 1576,
+      "tokens": 34,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1584,
+      "end": 1584,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1590,
+      "end": 1590,
+      "tokens": 57,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1592,
+      "end": 1592,
+      "tokens": 13,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1594,
+      "end": 1594,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1596,
+      "end": 1596,
+      "tokens": 73,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1604,
+      "end": 1604,
+      "tokens": 32,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1606,
+      "end": 1606,
+      "tokens": 2,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1632,
+      "end": 1632,
+      "tokens": 31,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1636,
+      "end": 1636,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1973,
+      "end": 1973,
+      "tokens": 43,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1983,
+      "end": 1983,
+      "tokens": 63,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1987,
+      "end": 1987,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 1999,
+      "end": 1999,
+      "tokens": 3,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2060,
+      "end": 2060,
+      "tokens": 43,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2063,
+      "end": 2063,
+      "tokens": 58,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2065,
+      "end": 2065,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2357,
+      "end": 2357,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2359,
+      "end": 2359,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2367,
+      "end": 2367,
+      "tokens": 3,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2391,
+      "end": 2391,
+      "tokens": 14,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2397,
+      "end": 2397,
+      "tokens": 66,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2483,
+      "end": 2483,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2491,
+      "end": 2491,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2493,
+      "end": 2493,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2501,
+      "end": 2501,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2505,
+      "end": 2505,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2516,
+      "end": 2516,
+      "tokens": 44,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2518,
+      "end": 2518,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2531,
+      "end": 2532,
+      "tokens": 158,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2538,
+      "end": 2538,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2542,
+      "end": 2542,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2552,
+      "end": 2552,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2560,
+      "end": 2560,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2570,
+      "end": 2570,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2576,
+      "end": 2576,
+      "tokens": 79,
+      "reason": "observation design and failure cases · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2501,
+      "end": 2501,
+      "tokens": 304,
+      "reason": "verification",
+      "question": "How is repetition unlike human repair, and what diagnostics are proposed?",
+      "resolution": "A procedural loop can be invisible as a return. Diagnosis needs indicators, inconsistency checks and repair."
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2515,
+      "end": 2516,
+      "tokens": 259,
+      "reason": "verification",
+      "question": "How is repetition unlike human repair, and what diagnostics are proposed?",
+      "resolution": "A procedural loop can be invisible as a return. Diagnosis needs indicators, inconsistency checks and repair."
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2056,
+      "end": 2063,
+      "tokens": 243,
+      "reason": "verification",
+      "question": "How is repetition unlike human repair, and what diagnostics are proposed?",
+      "resolution": "A procedural loop can be invisible as a return. Diagnosis needs indicators, inconsistency checks and repair."
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2586,
+      "end": 2586,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2605,
+      "end": 2605,
+      "tokens": 12,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2621,
+      "end": 2621,
+      "tokens": 12,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2631,
+      "end": 2631,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2639,
+      "end": 2639,
+      "tokens": 12,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2645,
+      "end": 2645,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2653,
+      "end": 2653,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2663,
+      "end": 2663,
+      "tokens": 12,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2665,
+      "end": 2665,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2683,
+      "end": 2683,
+      "tokens": 12,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2685,
+      "end": 2685,
+      "tokens": 38,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2699,
+      "end": 2699,
+      "tokens": 12,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2709,
+      "end": 2709,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2719,
+      "end": 2719,
+      "tokens": 12,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2739,
+      "end": 2739,
+      "tokens": 12,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2741,
+      "end": 2741,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2743,
+      "end": 2743,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2749,
+      "end": 2749,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2755,
+      "end": 2755,
+      "tokens": 12,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2757,
+      "end": 2757,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2795,
+      "end": 2795,
+      "tokens": 30,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2918,
+      "end": 2918,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2924,
+      "end": 2924,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3050,
+      "end": 3050,
+      "tokens": 43,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3124,
+      "end": 3124,
+      "tokens": 12,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3136,
+      "end": 3136,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3168,
+      "end": 3168,
+      "tokens": 16,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3170,
+      "end": 3170,
+      "tokens": 40,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3182,
+      "end": 3182,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3184,
+      "end": 3184,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3191,
+      "end": 3191,
+      "tokens": 16,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3193,
+      "end": 3193,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3195,
+      "end": 3195,
+      "tokens": 4,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3211,
+      "end": 3211,
+      "tokens": 16,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3233,
+      "end": 3233,
+      "tokens": 16,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3251,
+      "end": 3251,
+      "tokens": 16,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3272,
+      "end": 3272,
+      "tokens": 16,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3278,
+      "end": 3278,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3298,
+      "end": 3298,
+      "tokens": 16,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3300,
+      "end": 3300,
+      "tokens": 26,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3320,
+      "end": 3320,
+      "tokens": 16,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3348,
+      "end": 3348,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3382,
+      "end": 3382,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3392,
+      "end": 3392,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3436,
+      "end": 3436,
+      "tokens": 54,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3540,
+      "end": 3540,
+      "tokens": 50,
+      "reason": "later account of agency and visibility · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 2741,
+      "end": 2741,
+      "tokens": 554,
+      "reason": "verification",
+      "question": "Which practices are obscured by a transcript, report or assertion of symmetry?",
+      "resolution": "Airline reporting answers to two audiences. Performance involves more than wording. Material differences and standards require investigation."
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3300,
+      "end": 3300,
+      "tokens": 534,
+      "reason": "verification",
+      "question": "Which practices are obscured by a transcript, report or assertion of symmetry?",
+      "resolution": "Airline reporting answers to two audiences. Performance involves more than wording. Material differences and standards require investigation."
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3348,
+      "end": 3348,
+      "tokens": 589,
+      "reason": "verification",
+      "question": "Which practices are obscured by a transcript, report or assertion of symmetry?",
+      "resolution": "Airline reporting answers to two audiences. Performance involves more than wording. Material differences and standards require investigation."
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3436,
+      "end": 3436,
+      "tokens": 607,
+      "reason": "verification",
+      "question": "Which practices are obscured by a transcript, report or assertion of symmetry?",
+      "resolution": "Airline reporting answers to two audiences. Performance involves more than wording. Material differences and standards require investigation."
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3040,
+      "end": 3040,
+      "tokens": 39,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3046,
+      "end": 3046,
+      "tokens": 57,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3106,
+      "end": 3106,
+      "tokens": 10,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3108,
+      "end": 3108,
+      "tokens": 12,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3110,
+      "end": 3110,
+      "tokens": 57,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3112,
+      "end": 3112,
+      "tokens": 57,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3122,
+      "end": 3122,
+      "tokens": 57,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3554,
+      "end": 3554,
+      "tokens": 57,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3556,
+      "end": 3556,
+      "tokens": 33,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3558,
+      "end": 3558,
+      "tokens": 57,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3564,
+      "end": 3564,
+      "tokens": 57,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3576,
+      "end": 3576,
+      "tokens": 57,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "suchman-human-machine-reconfigurations",
+      "start": 3584,
+      "end": 3584,
+      "tokens": 57,
+      "reason": "extensions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1,
+      "end": 338,
+      "tokens": 1195,
+      "reason": "structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1080,
+      "end": 1080,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1082,
+      "end": 1082,
+      "tokens": 26,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1091,
+      "end": 1091,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1093,
+      "end": 1093,
+      "tokens": 40,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1305,
+      "end": 1305,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1307,
+      "end": 1307,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1309,
+      "end": 1309,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1311,
+      "end": 1311,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1315,
+      "end": 1315,
+      "tokens": 11,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1318,
+      "end": 1318,
+      "tokens": 12,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1322,
+      "end": 1322,
+      "tokens": 27,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1326,
+      "end": 1326,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1330,
+      "end": 1330,
+      "tokens": 10,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1332,
+      "end": 1333,
+      "tokens": 31,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1337,
+      "end": 1337,
+      "tokens": 26,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1339,
+      "end": 1339,
+      "tokens": 12,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1341,
+      "end": 1341,
+      "tokens": 18,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1343,
+      "end": 1343,
+      "tokens": 24,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1345,
+      "end": 1345,
+      "tokens": 20,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1349,
+      "end": 1350,
+      "tokens": 34,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1352,
+      "end": 1352,
+      "tokens": 21,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1354,
+      "end": 1354,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1358,
+      "end": 1358,
+      "tokens": 28,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1360,
+      "end": 1362,
+      "tokens": 158,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1364,
+      "end": 1364,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1377,
+      "end": 1377,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1379,
+      "end": 1379,
+      "tokens": 41,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1381,
+      "end": 1381,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1383,
+      "end": 1383,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1385,
+      "end": 1385,
+      "tokens": 8,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1387,
+      "end": 1387,
+      "tokens": 32,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1391,
+      "end": 1391,
+      "tokens": 20,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1399,
+      "end": 1399,
+      "tokens": 23,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1402,
+      "end": 1402,
+      "tokens": 25,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1404,
+      "end": 1404,
+      "tokens": 22,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1406,
+      "end": 1406,
+      "tokens": 29,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1408,
+      "end": 1408,
+      "tokens": 37,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1410,
+      "end": 1410,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1412,
+      "end": 1412,
+      "tokens": 15,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1414,
+      "end": 1414,
+      "tokens": 47,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1417,
+      "end": 1418,
+      "tokens": 44,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1420,
+      "end": 1421,
+      "tokens": 57,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1423,
+      "end": 1423,
+      "tokens": 50,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1425,
+      "end": 1425,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1431,
+      "end": 1432,
+      "tokens": 28,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1495,
+      "end": 1495,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1497,
+      "end": 1497,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1504,
+      "end": 1504,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1510,
+      "end": 1510,
+      "tokens": 17,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1516,
+      "end": 1516,
+      "tokens": 9,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1518,
+      "end": 1518,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1520,
+      "end": 1520,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1525,
+      "end": 1525,
+      "tokens": 15,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1527,
+      "end": 1527,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1529,
+      "end": 1529,
+      "tokens": 4,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1532,
+      "end": 1532,
+      "tokens": 17,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1536,
+      "end": 1536,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1542,
+      "end": 1542,
+      "tokens": 7,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1546,
+      "end": 1546,
+      "tokens": 27,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1552,
+      "end": 1552,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1554,
+      "end": 1554,
+      "tokens": 16,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1556,
+      "end": 1556,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1558,
+      "end": 1558,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1560,
+      "end": 1560,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1562,
+      "end": 1562,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1566,
+      "end": 1566,
+      "tokens": 30,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1568,
+      "end": 1569,
+      "tokens": 64,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1571,
+      "end": 1571,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1573,
+      "end": 1573,
+      "tokens": 49,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1575,
+      "end": 1575,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1577,
+      "end": 1577,
+      "tokens": 16,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1579,
+      "end": 1579,
+      "tokens": 24,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1581,
+      "end": 1581,
+      "tokens": 40,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1583,
+      "end": 1583,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1585,
+      "end": 1585,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1587,
+      "end": 1587,
+      "tokens": 21,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1589,
+      "end": 1589,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1591,
+      "end": 1591,
+      "tokens": 27,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1593,
+      "end": 1594,
+      "tokens": 42,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1596,
+      "end": 1596,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1598,
+      "end": 1598,
+      "tokens": 45,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1600,
+      "end": 1600,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1602,
+      "end": 1602,
+      "tokens": 44,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1606,
+      "end": 1606,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1608,
+      "end": 1608,
+      "tokens": 53,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1610,
+      "end": 1610,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1617,
+      "end": 1617,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1619,
+      "end": 1621,
+      "tokens": 71,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1623,
+      "end": 1623,
+      "tokens": 16,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1625,
+      "end": 1625,
+      "tokens": 28,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1627,
+      "end": 1628,
+      "tokens": 63,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1631,
+      "end": 1631,
+      "tokens": 45,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1636,
+      "end": 1636,
+      "tokens": 13,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1638,
+      "end": 1638,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1640,
+      "end": 1641,
+      "tokens": 55,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1646,
+      "end": 1646,
+      "tokens": 42,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1656,
+      "end": 1656,
+      "tokens": 8,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1663,
+      "end": 1663,
+      "tokens": 8,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1667,
+      "end": 1668,
+      "tokens": 56,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1771,
+      "end": 1771,
+      "tokens": 22,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1773,
+      "end": 1773,
+      "tokens": 9,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1775,
+      "end": 1775,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1780,
+      "end": 1780,
+      "tokens": 15,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1782,
+      "end": 1782,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1784,
+      "end": 1784,
+      "tokens": 13,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1786,
+      "end": 1788,
+      "tokens": 163,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1790,
+      "end": 1790,
+      "tokens": 13,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1792,
+      "end": 1792,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1794,
+      "end": 1794,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1796,
+      "end": 1796,
+      "tokens": 16,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1798,
+      "end": 1798,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1924,
+      "end": 1924,
+      "tokens": 15,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1926,
+      "end": 1926,
+      "tokens": 14,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1931,
+      "end": 1931,
+      "tokens": 15,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1935,
+      "end": 1935,
+      "tokens": 11,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1937,
+      "end": 1937,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1941,
+      "end": 1941,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1943,
+      "end": 1948,
+      "tokens": 294,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2091,
+      "end": 2091,
+      "tokens": 49,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2095,
+      "end": 2095,
+      "tokens": 38,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2097,
+      "end": 2097,
+      "tokens": 21,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2099,
+      "end": 2100,
+      "tokens": 37,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2191,
+      "end": 2191,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2193,
+      "end": 2193,
+      "tokens": 7,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2195,
+      "end": 2195,
+      "tokens": 22,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2197,
+      "end": 2197,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2199,
+      "end": 2199,
+      "tokens": 54,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2201,
+      "end": 2205,
+      "tokens": 163,
+      "reason": "reader questions and source practice · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1642,
+      "end": 1644,
+      "tokens": 47,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1648,
+      "end": 1654,
+      "tokens": 129,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1658,
+      "end": 1661,
+      "tokens": 63,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1669,
+      "end": 1676,
+      "tokens": 225,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2405,
+      "end": 2419,
+      "tokens": 247,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2458,
+      "end": 2470,
+      "tokens": 313,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2554,
+      "end": 2575,
+      "tokens": 373,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2629,
+      "end": 2632,
+      "tokens": 89,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2731,
+      "end": 2743,
+      "tokens": 323,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2752,
+      "end": 2756,
+      "tokens": 119,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2765,
+      "end": 2771,
+      "tokens": 181,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2947,
+      "end": 2961,
+      "tokens": 383,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3060,
+      "end": 3076,
+      "tokens": 281,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3085,
+      "end": 3094,
+      "tokens": 308,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3322,
+      "end": 3336,
+      "tokens": 262,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3363,
+      "end": 3371,
+      "tokens": 213,
+      "reason": "claim types, examples and warrants · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3534,
+      "end": 3555,
+      "tokens": 365,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3645,
+      "end": 3654,
+      "tokens": 271,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3734,
+      "end": 3762,
+      "tokens": 449,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3897,
+      "end": 3903,
+      "tokens": 118,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 4149,
+      "end": 4160,
+      "tokens": 92,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 4411,
+      "end": 4421,
+      "tokens": 129,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 4494,
+      "end": 4500,
+      "tokens": 136,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 4750,
+      "end": 4756,
+      "tokens": 89,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 4826,
+      "end": 4834,
+      "tokens": 130,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 5038,
+      "end": 5044,
+      "tokens": 117,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 5185,
+      "end": 5189,
+      "tokens": 101,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 5237,
+      "end": 5247,
+      "tokens": 160,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 5266,
+      "end": 5275,
+      "tokens": 177,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 5380,
+      "end": 5394,
+      "tokens": 305,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 5451,
+      "end": 5457,
+      "tokens": 135,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 5489,
+      "end": 5493,
+      "tokens": 101,
+      "reason": "drafting and ethics · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 1435,
+      "end": 1440,
+      "tokens": 50,
+      "reason": "extra conditions and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2577,
+      "end": 2582,
+      "tokens": 113,
+      "reason": "extra conditions and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2611,
+      "end": 2619,
+      "tokens": 193,
+      "reason": "extra conditions and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2788,
+      "end": 2802,
+      "tokens": 234,
+      "reason": "extra conditions and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3342,
+      "end": 3356,
+      "tokens": 312,
+      "reason": "extra conditions and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3766,
+      "end": 3778,
+      "tokens": 299,
+      "reason": "extra conditions and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3920,
+      "end": 3925,
+      "tokens": 101,
+      "reason": "extra conditions and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 4173,
+      "end": 4188,
+      "tokens": 206,
+      "reason": "extra conditions and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 4425,
+      "end": 4435,
+      "tokens": 191,
+      "reason": "extra conditions and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 5399,
+      "end": 5409,
+      "tokens": 250,
+      "reason": "extra conditions and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2494,
+      "end": 2498,
+      "tokens": 155,
+      "reason": "verification · excerpts",
+      "question": "Which applications, counterarguments and design limits are supported?",
+      "resolution": "Storyboards expose missing support. A true warrant may fail either instance test. Align representation with the comparison."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2619,
+      "end": 2623,
+      "tokens": 155,
+      "reason": "verification · excerpts",
+      "question": "Which applications, counterarguments and design limits are supported?",
+      "resolution": "Storyboards expose missing support. A true warrant may fail either instance test. Align representation with the comparison."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3014,
+      "end": 3018,
+      "tokens": 92,
+      "reason": "verification · excerpts",
+      "question": "Which applications, counterarguments and design limits are supported?",
+      "resolution": "Storyboards expose missing support. A true warrant may fail either instance test. Align representation with the comparison."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3032,
+      "end": 3040,
+      "tokens": 173,
+      "reason": "verification · excerpts",
+      "question": "Which applications, counterarguments and design limits are supported?",
+      "resolution": "Storyboards expose missing support. A true warrant may fail either instance test. Align representation with the comparison."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3107,
+      "end": 3117,
+      "tokens": 249,
+      "reason": "verification · excerpts",
+      "question": "Which applications, counterarguments and design limits are supported?",
+      "resolution": "Storyboards expose missing support. A true warrant may fail either instance test. Align representation with the comparison."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3140,
+      "end": 3144,
+      "tokens": 39,
+      "reason": "verification · excerpts",
+      "question": "Which applications, counterarguments and design limits are supported?",
+      "resolution": "Storyboards expose missing support. A true warrant may fail either instance test. Align representation with the comparison."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3182,
+      "end": 3196,
+      "tokens": 284,
+      "reason": "verification · excerpts",
+      "question": "Which applications, counterarguments and design limits are supported?",
+      "resolution": "Storyboards expose missing support. A true warrant may fail either instance test. Align representation with the comparison."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3883,
+      "end": 3890,
+      "tokens": 111,
+      "reason": "verification · excerpts",
+      "question": "Which applications, counterarguments and design limits are supported?",
+      "resolution": "Storyboards expose missing support. A true warrant may fail either instance test. Align representation with the comparison."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 3963,
+      "end": 3965,
+      "tokens": 63,
+      "reason": "verification · excerpts",
+      "question": "Which applications, counterarguments and design limits are supported?",
+      "resolution": "Storyboards expose missing support. A true warrant may fail either instance test. Align representation with the comparison."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 4190,
+      "end": 4204,
+      "tokens": 269,
+      "reason": "verification · excerpts",
+      "question": "Which applications, counterarguments and design limits are supported?",
+      "resolution": "Storyboards expose missing support. A true warrant may fail either instance test. Align representation with the comparison."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 5079,
+      "end": 5087,
+      "tokens": 161,
+      "reason": "verification · excerpts",
+      "question": "Which applications, counterarguments and design limits are supported?",
+      "resolution": "Storyboards expose missing support. A true warrant may fail either instance test. Align representation with the comparison."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1,
+      "end": 179,
+      "tokens": 1336,
+      "reason": "structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 554,
+      "end": 554,
+      "tokens": 45,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 744,
+      "end": 744,
+      "tokens": 45,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 752,
+      "end": 754,
+      "tokens": 57,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 977,
+      "end": 977,
+      "tokens": 6,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 979,
+      "end": 979,
+      "tokens": 12,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1023,
+      "end": 1023,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1027,
+      "end": 1027,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1044,
+      "end": 1044,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1076,
+      "end": 1076,
+      "tokens": 8,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1080,
+      "end": 1080,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1088,
+      "end": 1088,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1092,
+      "end": 1092,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1163,
+      "end": 1163,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1165,
+      "end": 1165,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1167,
+      "end": 1167,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1169,
+      "end": 1169,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1182,
+      "end": 1182,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1184,
+      "end": 1185,
+      "tokens": 106,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1187,
+      "end": 1187,
+      "tokens": 29,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1189,
+      "end": 1189,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1191,
+      "end": 1191,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1356,
+      "end": 1356,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1358,
+      "end": 1358,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1367,
+      "end": 1367,
+      "tokens": 39,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1373,
+      "end": 1373,
+      "tokens": 42,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1375,
+      "end": 1375,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1377,
+      "end": 1377,
+      "tokens": 17,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1386,
+      "end": 1386,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1390,
+      "end": 1390,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1392,
+      "end": 1392,
+      "tokens": 17,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1394,
+      "end": 1394,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1407,
+      "end": 1407,
+      "tokens": 31,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1411,
+      "end": 1411,
+      "tokens": 41,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1417,
+      "end": 1417,
+      "tokens": 12,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1423,
+      "end": 1423,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1425,
+      "end": 1425,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1438,
+      "end": 1438,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1442,
+      "end": 1442,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1444,
+      "end": 1444,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1446,
+      "end": 1446,
+      "tokens": 16,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1448,
+      "end": 1448,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1450,
+      "end": 1450,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1452,
+      "end": 1452,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1459,
+      "end": 1459,
+      "tokens": 10,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1463,
+      "end": 1463,
+      "tokens": 17,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1465,
+      "end": 1465,
+      "tokens": 59,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1577,
+      "end": 1577,
+      "tokens": 60,
+      "reason": "definition design and boundary · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 756,
+      "end": 764,
+      "tokens": 313,
+      "reason": "verification · excerpts",
+      "question": "What separates the case from the embedded unit and the protocol from an interview?",
+      "resolution": "Separate case boundaries and data sources, return to the case, and distinguish field prompts from overarching questions."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 974,
+      "end": 980,
+      "tokens": 65,
+      "reason": "verification · excerpts",
+      "question": "What separates the case from the embedded unit and the protocol from an interview?",
+      "resolution": "Separate case boundaries and data sources, return to the case, and distinguish field prompts from overarching questions."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1044,
+      "end": 1044,
+      "tokens": 83,
+      "reason": "verification · excerpts",
+      "question": "What separates the case from the embedded unit and the protocol from an interview?",
+      "resolution": "Separate case boundaries and data sources, return to the case, and distinguish field prompts from overarching questions."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1417,
+      "end": 1419,
+      "tokens": 166,
+      "reason": "verification · excerpts",
+      "question": "What separates the case from the embedded unit and the protocol from an interview?",
+      "resolution": "Separate case boundaries and data sources, return to the case, and distinguish field prompts from overarching questions."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1575,
+      "end": 1577,
+      "tokens": 164,
+      "reason": "verification · excerpts",
+      "question": "What separates the case from the embedded unit and the protocol from an interview?",
+      "resolution": "Separate case boundaries and data sources, return to the case, and distinguish field prompts from overarching questions."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2140,
+      "end": 2175,
+      "tokens": 798,
+      "reason": "verification · excerpts",
+      "question": "What separates the case from the embedded unit and the protocol from an interview?",
+      "resolution": "Separate case boundaries and data sources, return to the case, and distinguish field prompts from overarching questions."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2260,
+      "end": 2262,
+      "tokens": 166,
+      "reason": "verification · excerpts",
+      "question": "What separates the case from the embedded unit and the protocol from an interview?",
+      "resolution": "Separate case boundaries and data sources, return to the case, and distinguish field prompts from overarching questions."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2695,
+      "end": 2705,
+      "tokens": 286,
+      "reason": "verification · excerpts",
+      "question": "What separates the case from the embedded unit and the protocol from an interview?",
+      "resolution": "Separate case boundaries and data sources, return to the case, and distinguish field prompts from overarching questions."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2797,
+      "end": 2814,
+      "tokens": 363,
+      "reason": "verification · excerpts",
+      "question": "What separates the case from the embedded unit and the protocol from an interview?",
+      "resolution": "Separate case boundaries and data sources, return to the case, and distinguish field prompts from overarching questions."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2831,
+      "end": 2833,
+      "tokens": 87,
+      "reason": "verification · excerpts",
+      "question": "What separates the case from the embedded unit and the protocol from an interview?",
+      "resolution": "Separate case boundaries and data sources, return to the case, and distinguish field prompts from overarching questions."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3280,
+      "end": 3280,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3284,
+      "end": 3284,
+      "tokens": 46,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3289,
+      "end": 3289,
+      "tokens": 16,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3293,
+      "end": 3293,
+      "tokens": 28,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3297,
+      "end": 3297,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3299,
+      "end": 3299,
+      "tokens": 43,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3301,
+      "end": 3301,
+      "tokens": 49,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3312,
+      "end": 3312,
+      "tokens": 46,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3316,
+      "end": 3316,
+      "tokens": 36,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3328,
+      "end": 3328,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3350,
+      "end": 3350,
+      "tokens": 35,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3352,
+      "end": 3352,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3354,
+      "end": 3354,
+      "tokens": 11,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3356,
+      "end": 3356,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3358,
+      "end": 3358,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3360,
+      "end": 3360,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3365,
+      "end": 3365,
+      "tokens": 17,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3370,
+      "end": 3370,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3372,
+      "end": 3372,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3376,
+      "end": 3376,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3378,
+      "end": 3378,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3380,
+      "end": 3380,
+      "tokens": 12,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3384,
+      "end": 3384,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3400,
+      "end": 3400,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3402,
+      "end": 3402,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3404,
+      "end": 3404,
+      "tokens": 12,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3406,
+      "end": 3406,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3409,
+      "end": 3409,
+      "tokens": 39,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3413,
+      "end": 3413,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3466,
+      "end": 3466,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3470,
+      "end": 3470,
+      "tokens": 7,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3472,
+      "end": 3472,
+      "tokens": 43,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3483,
+      "end": 3483,
+      "tokens": 25,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3485,
+      "end": 3485,
+      "tokens": 29,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3487,
+      "end": 3487,
+      "tokens": 40,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3492,
+      "end": 3492,
+      "tokens": 13,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3496,
+      "end": 3496,
+      "tokens": 37,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3530,
+      "end": 3530,
+      "tokens": 36,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3532,
+      "end": 3532,
+      "tokens": 6,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3534,
+      "end": 3534,
+      "tokens": 52,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3536,
+      "end": 3536,
+      "tokens": 37,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3547,
+      "end": 3547,
+      "tokens": 57,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3549,
+      "end": 3549,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3551,
+      "end": 3551,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3553,
+      "end": 3553,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3618,
+      "end": 3618,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3622,
+      "end": 3622,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3628,
+      "end": 3628,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3630,
+      "end": 3630,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3634,
+      "end": 3634,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3636,
+      "end": 3636,
+      "tokens": 21,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3739,
+      "end": 3739,
+      "tokens": 51,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3741,
+      "end": 3741,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3750,
+      "end": 3750,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3754,
+      "end": 3754,
+      "tokens": 14,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3756,
+      "end": 3756,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3758,
+      "end": 3758,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3866,
+      "end": 3866,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3868,
+      "end": 3868,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3870,
+      "end": 3870,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3872,
+      "end": 3872,
+      "tokens": 18,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3876,
+      "end": 3876,
+      "tokens": 31,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3878,
+      "end": 3878,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3880,
+      "end": 3880,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3882,
+      "end": 3882,
+      "tokens": 37,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3886,
+      "end": 3886,
+      "tokens": 41,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3888,
+      "end": 3888,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3890,
+      "end": 3890,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3892,
+      "end": 3892,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3894,
+      "end": 3894,
+      "tokens": 17,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3896,
+      "end": 3896,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3898,
+      "end": 3898,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3900,
+      "end": 3900,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3902,
+      "end": 3902,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3908,
+      "end": 3908,
+      "tokens": 58,
+      "reason": "analysis methods and case · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3890,
+      "end": 3908,
+      "tokens": 1044,
+      "reason": "verification",
+      "question": "What comparison, unit and alternative survive in the base closure and redesign discussion?",
+      "resolution": "Seasonally matched observations and comparisons leave possible foregone growth. Verify design changes and specify original conditions."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1577,
+      "end": 1577,
+      "tokens": 196,
+      "reason": "verification",
+      "question": "What comparison, unit and alternative survive in the base closure and redesign discussion?",
+      "resolution": "Seasonally matched observations and comparisons leave possible foregone growth. Verify design changes and specify original conditions."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1003,
+      "end": 1013,
+      "tokens": 158,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1046,
+      "end": 1052,
+      "tokens": 126,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1281,
+      "end": 1287,
+      "tokens": 223,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1309,
+      "end": 1311,
+      "tokens": 111,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1951,
+      "end": 1958,
+      "tokens": 244,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2835,
+      "end": 2837,
+      "tokens": 111,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3500,
+      "end": 3515,
+      "tokens": 346,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 4510,
+      "end": 4517,
+      "tokens": 72,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 4606,
+      "end": 4612,
+      "tokens": 223,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 4985,
+      "end": 4991,
+      "tokens": 223,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 5031,
+      "end": 5037,
+      "tokens": 203,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 5065,
+      "end": 5077,
+      "tokens": 343,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 5257,
+      "end": 5261,
+      "tokens": 167,
+      "reason": "additional design checks and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 994,
+      "end": 998,
+      "tokens": 157,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1825,
+      "end": 1835,
+      "tokens": 253,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1959,
+      "end": 1965,
+      "tokens": 222,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2090,
+      "end": 2096,
+      "tokens": 196,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2105,
+      "end": 2105,
+      "tokens": 52,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2203,
+      "end": 2205,
+      "tokens": 104,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2236,
+      "end": 2240,
+      "tokens": 111,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2722,
+      "end": 2729,
+      "tokens": 187,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3789,
+      "end": 3797,
+      "tokens": 262,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 4519,
+      "end": 4527,
+      "tokens": 209,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 4614,
+      "end": 4614,
+      "tokens": 52,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 4828,
+      "end": 4834,
+      "tokens": 140,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 5082,
+      "end": 5103,
+      "tokens": 311,
+      "reason": "further limits and scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 998,
+      "end": 998,
+      "tokens": 149,
+      "reason": "verification",
+      "question": "Does exploration need a stated aim? What belongs to context and how are web claims to be treated?",
+      "resolution": "Explicit purpose and success criteria, time limits and cross-checks."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1044,
+      "end": 1044,
+      "tokens": 286,
+      "reason": "verification",
+      "question": "Does exploration need a stated aim? What belongs to context and how are web claims to be treated?",
+      "resolution": "Explicit purpose and success criteria, time limits and cross-checks."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2835,
+      "end": 2835,
+      "tokens": 181,
+      "reason": "verification",
+      "question": "Does exploration need a stated aim? What belongs to context and how are web claims to be treated?",
+      "resolution": "Explicit purpose and success criteria, time limits and cross-checks."
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1665,
+      "end": 1667,
+      "tokens": 120,
+      "reason": "additional application limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1731,
+      "end": 1731,
+      "tokens": 60,
+      "reason": "additional application limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 1776,
+      "end": 1778,
+      "tokens": 120,
+      "reason": "additional application limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 2937,
+      "end": 2941,
+      "tokens": 181,
+      "reason": "additional application limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3015,
+      "end": 3017,
+      "tokens": 120,
+      "reason": "additional application limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3185,
+      "end": 3187,
+      "tokens": 120,
+      "reason": "additional application limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3802,
+      "end": 3814,
+      "tokens": 369,
+      "reason": "additional application limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 3947,
+      "end": 3949,
+      "tokens": 110,
+      "reason": "additional application limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 4056,
+      "end": 4062,
+      "tokens": 136,
+      "reason": "additional application limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 4531,
+      "end": 4535,
+      "tokens": 156,
+      "reason": "additional application limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 4814,
+      "end": 4816,
+      "tokens": 116,
+      "reason": "additional application limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "yin-case-study-research",
+      "start": 5121,
+      "end": 5130,
+      "tokens": 252,
+      "reason": "additional application limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2556,
+      "end": 2556,
+      "tokens": 115,
+      "reason": "verification",
+      "question": "What evidence does each type of claim require and what does the graphic emphasize?",
+      "resolution": "Policy demands a further defense of feasibility and alternatives. Bars emphasize comparison and lines suggest ongoing change."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2573,
+      "end": 2573,
+      "tokens": 150,
+      "reason": "verification",
+      "question": "What evidence does each type of claim require and what does the graphic emphasize?",
+      "resolution": "Policy demands a further defense of feasibility and alternatives. Bars emphasize comparison and lines suggest ongoing change."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 2575,
+      "end": 2575,
+      "tokens": 90,
+      "reason": "verification",
+      "question": "What evidence does each type of claim require and what does the graphic emphasize?",
+      "resolution": "Policy demands a further defense of feasibility and alternatives. Bars emphasize comparison and lines suggest ongoing change."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 4175,
+      "end": 4175,
+      "tokens": 46,
+      "reason": "verification",
+      "question": "What evidence does each type of claim require and what does the graphic emphasize?",
+      "resolution": "Policy demands a further defense of feasibility and alternatives. Bars emphasize comparison and lines suggest ongoing change."
+    },
+    {
+      "source": "booth-craft-of-research",
+      "start": 4190,
+      "end": 4190,
+      "tokens": 58,
+      "reason": "verification",
+      "question": "What evidence does each type of claim require and what does the graphic emphasize?",
+      "resolution": "Policy demands a further defense of feasibility and alternatives. Bars emphasize comparison and lines suggest ongoing change."
+    }
+  ],
+  "method": "Inclusive line coordinates in the linked Markdown by source hash. A line counts once even for a targeted sentence or fragment. Tokens are script-density estimates on the displayed text, including targeted excerpt fragments, excluding navigation probes and original edition spot checks."
+}

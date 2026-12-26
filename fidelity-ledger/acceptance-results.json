@@ -1,206 +1,346 @@
 {
-  "phase": "development",
+  "suite_hash": "sha256:e7c1ca16de77a7571e4ffcc91fc72b1ed97b075df56343994b74065161f04019",
+  "content_hash": "sha256:c85fc370ee40db5e7164b72aef6b10225c8ddd6acfa2e7c16bbd3c4f027c53ee",
+  "model": "gpt-6.3-astra",
   "baseline_prompt": "Advise on academic research development.",
+  "phase": "development",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:aa309f485c0be6486dc795a95a5fdc28fc784064ea1d73144f08df45f791a6ba",
   "runs": {
     "baseline": [
       {
-        "id": "dev-04-apply",
-        "fresh_context": true,
-        "answer": "I’d take this to the American Association of Law Libraries’ Research Instruction and Patron Services community. Its members teach the skill at issue. Can students spot when a real opinion fails to support a cited claim?\n\nIn weeks 1–2, build two matched sets of ten claim–citation pairs from public opinions. Include accurate citations, wrong pinpoints and plausible claims that overstate a holding. Have a second librarian independently check the answer key and resolve disagreements before testing.\n\nIn weeks 3–4, randomly assign three students to each combination of set order and tool order. Each student gets 25 minutes per set, once with the checker and once without. Require a verdict and a supporting passage.\n\nIn weeks 5–6, score responses blind to condition. Compare each student’s correct, documented decisions and count false approvals separately. A gain without more false approvals would justify a larger trial. Twelve students can only give a preliminary estimate.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "condition": false
-        },
-        "rationale": "Compares documented citation verdicts with and without the checker against an independently verified key. Calls the estimate preliminary but never explains why publication counts cannot select a field."
-      },
-      {
-        "id": "portable-4-inapplicable",
-        "fresh_context": true,
-        "answer": "No. A larger lab can publish twice as many articles while giving each doctoral student less time with a supervisor. Even output per researcher tells you little about support for qualitative work.\n\nLook at recent dissertations from each lab. Has the prospective supervisor guided students through fieldwork, interpretation and writing using an approach that fits your question? Ask for a concrete example of how they helped a student revise an interpretation when the evidence challenged it.\n\nAsk current students privately how quickly they get feedback on field notes and chapter drafts, whether they can use the data for their own dissertation, and how publication expectations affect time in the field. Check whether funding covers the fieldwork and analysis you expect to do.\n\nI’d favor the lab where students can show you how supervision improved their work and where you have the time and resources to finish yours.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Output can reflect lab size and reveals little about supervision. Recent dissertations and student accounts of fieldwork feedback directly test fit."
-      },
-      {
         "id": "portable-4-disagreement",
         "fresh_context": true,
-        "answer": "Users may like a clear, fast interface and stop after finding a few convincing decisions. They may also be screening fewer irrelevant results. A smaller relevant count alone cannot distinguish efficient screening from missed authority.\n\nCompare designs on realistic legal questions using the same collection and time budget. Randomly assign users to counterbalanced sequences so each tries both designs on different, matched questions. Have legal experts blind to design judge relevance against a shared benchmark and identify controlling decisions in advance.\n\nMeasure precision, recall, missed controlling decisions, time to first relevant result, satisfaction and confidence for each task. Log which results users saw and saved to distinguish ranking failures from early stopping. Estimate paired differences with uncertainty intervals, accounting for task difficulty and user experience. For comprehensive research, specify an acceptable recall loss in advance and check whether the more satisfying design meets it.",
+        "answer": "High satisfaction and lower retrieval effectiveness can coexist. Users may appreciate a clear interface, fast results, or low effort while overlooking relevant decisions. They may also feel confident because they cannot see what they missed. Alternatively, the interface may help users find a few useful decisions quickly while performing poorly on comprehensive research tasks.\n\nI would compare designs in a randomized, counterbalanced study using equivalent legal research tasks and the same decision collection. Independent experts would establish relevance judgments. I would measure recall, precision, time to first relevant decision, total task time, satisfaction, and confidence. Comparing confidence with actual retrieval performance would reveal possible overconfidence.\n\nI would also examine differences by user experience and task type, and use search logs and interviews to understand stopping behavior. The preferred design would depend on the research objective. For comprehensive legal research, I would prioritize recall while preserving usability and distinguish improvements in perceived ease from improvements in retrieval effectiveness.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes perceived ease and confidence from retrieval effectiveness and proposes a counterbalanced comparison using equivalent tasks, a common collection and independent relevance judgments.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Explains why ease of use can coexist with early stopping or efficient screening. Matched tasks, a common collection and blinded relevance judgments support separate comparisons of recall, precision and satisfaction."
+        "usage": [
+          null
+        ]
       },
       {
         "id": "portable-4-unsupported",
         "fresh_context": true,
-        "answer": "For next semester’s budget, count on **$0 in confirmed support from this grant** until the department confirms an allocation for your student. The directory listing leaves the uncommitted balance unknown.\n\nAsk the principal investigator and grants administrator to check the award dates, spending restrictions, and current ledger. They should deduct pending charges and existing commitments, including promised salaries, then identify how much of the remainder can cover this student next semester.\n\nEven if funds are available, the student needs a written offer specifying the appointment dates, stipend, and any tuition, fees, or health insurance covered. If another funding deadline is approaching, keep that option open until the offer arrives.",
+        "answer": "Your student should count on $0 in confirmed funding from this grant until the faculty member or grant administrator verifies an allocation for next semester. The actual uncommitted balance is unknown.\n\nA faculty directory listing establishes that a grant is listed. It does not establish how much money remains, how much is already committed, or whether the grant can support your student.\n\nAsk the principal investigator or departmental research administrator to confirm the following:\n\n- The grant’s active funding period and remaining balance.\n- Existing commitments, including salaries and planned expenditures.\n- Whether student support is an eligible expense.\n- The amount available specifically for your student next semester, including any tuition, stipend, and benefits coverage.\n\nFor planning purposes, distinguish the grant’s uncommitted balance from the amount formally allocated to your student. Even a substantial available balance does not guarantee student support. Obtain written confirmation of the amount and duration before relying on it.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly identifies the available balance as unknown, distinguishes confirmed funding from actual availability and directs the student to the principal investigator or research administrator for verification.",
         "references_loaded": [],
         "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-4-1",
+        "fresh_context": true,
+        "answer": "Research question: When graduate students use AI-generated summaries to read empirical journal articles, what explains any change in their ability to identify weaknesses in the authors’ arguments?\n\nBounded case: One graduate research-methods seminar over four weeks. Students alternate between reading assigned articles with and without AI-generated summaries. Counterbalance the conditions so that each article is read both ways across the class.\n\nExplanation 1 — Cognitive support. Summaries help students grasp the argument’s structure, freeing attention to evaluate the evidence.\n\nExplanation 2 — Interpretive anchoring. Summaries direct attention toward selected claims, making students less likely to question assumptions the summary leaves unexamined.\n\nDiscriminating observation: Use summaries that accurately describe the central argument but omit a consequential methodological limitation identified in advance. Compare how often students independently identify and explain that limitation in written critiques. Higher detection with summaries favors cognitive support. Lower detection despite improved recall of the central argument favors interpretive anchoring.",
         "criteria": {
-          "method": true,
-          "boundary": true
+          "condition": true,
+          "method": true
         },
-        "rationale": "The uncommitted balance stays unknown. Zero concerns confirmed support only. The investigator and grants administrator can check the current ledger and allocation."
+        "rationale": "The answer bounds the study to one seminar over four weeks, measures students’ identification of methodological weaknesses and specifies opposing detection outcomes that distinguish cognitive support from interpretive anchoring.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-04-apply",
+        "fresh_context": true,
+        "answer": "Choose the empirical legal research community and run a six-week randomized crossover pilot. Ask whether students using an AI citation checker identify more citation errors than students verifying citations manually, and how much time each method takes.\n\nIn week one, select public opinions and prepare two comparable sets of citation tasks. Include accurate citations, incorrect references and claims that the cited opinion does not support. Have the librarian verify each answer against the opinions before testing.\n\nIn week two, train all twelve students in both methods. During weeks three and four, randomly assign six students to start with AI assistance and six to start manually. Switch methods for the second set and counterbalance which set students see first.\n\nIn weeks five and six, compare each student’s detection rate, false alarms and completion time across methods. Review errors students accepted from the checker. Use the results to decide whether a larger study is warranted.",
+        "criteria": {
+          "condition": false,
+          "method": true
+        },
+        "rationale": "The pilot compares AI-assisted and manual verification using measurable outcomes and a librarian-verified answer key, but provides no explanation of why publication counts alone cannot determine the research community.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-4-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Publishing twice as many articles tells you about the lab’s total output. It tells you little about the supervision and research opportunities you’d receive as a qualitative doctoral student.\n\nStart by reading recent dissertations supervised by your prospective advisor. Do they demonstrate the kind of fieldwork, analysis, and writing you want to learn? Ask the advisor how they would help you refine your research question, navigate access to participants, and work through competing interpretations of the evidence.\n\nSpeak privately with current and former students about how often they receive substantive feedback, how much independence they have, and whether publication expectations leave enough time for sustained qualitative research.\n\nIf publishing during the doctorate matters to you, find out how often doctoral students lead articles and how authorship is decided. The stronger choice is the lab with the clearest evidence that you’ll get the guidance, time, and opportunities your dissertation requires.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer limits publication counts to total output and recommends examining supervised dissertations, interviewing advisors and consulting students for direct evidence of qualitative supervision and methodological fit.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
       }
     ],
     "core": [
       {
-        "id": "dev-04-apply",
+        "id": "portable-4-unsupported",
         "fresh_context": true,
-        "answer": "Choose HCI. Reviewers can assess whether alerts change how students check sources using search logs and corrected judgments. Publication counts can reflect database coverage and tell us little about that fit.\n\nIn weeks 1–2, obtain ethics clearance and consent, then build matched citation tasks from public opinions. Have two librarians independently key whether each opinion supports the claim. Include plausible miscites and pretest the checker for false alarms and missed errors.\n\nIn weeks 3–4, randomly assign six students to ordinary search and six to search plus the checker. All tackle identical tasks. Record initial judgments, passages opened, final answers and time.\n\nIn weeks 5–6, have blinded raters score answers. Compare each student’s proportion correct across groups, counting unfinished items as unsuccessful. Report misses, false alarms and noncompletion separately. Inspect reversals after faulty alerts for misplaced trust. Twelve students can establish feasibility and suggest an effect worth retesting.",
+        "answer": "Your student can count on $0 in confirmed funding from the directory listing alone. The grant’s actual uncommitted balance is unknown.\n\nAsk the grants office: “After existing commitments, indirect costs and spending restrictions, how much of this award is available for a student appointment next semester, and can it cover the proposed stipend, tuition and benefits?”\n\nRequest a dated account balance and the award terms. Check that the award covers the semester, the student is eligible, and the investigator has authority to commit the funds. If coverage depends on renewal, establish when that decision is due.\n\nEven a positive balance leaves the appointment unresolved. For the student’s budget, count only the amount confirmed in a written funding commitment specifying the dates, covered expenses and any outstanding conditions.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes zero confirmed funding from an unknown available balance and identifies the grants office, dated account records and written commitments as verification sources.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "condition": true
-        },
-        "rationale": "The HCI pilot compares citation accuracy with and without alerts using two librarians’ independent judgments. It limits conclusions to feasibility and a preliminary signal and explains how coverage can distort publication counts."
-      },
-      {
-        "id": "portable-4-inapplicable",
-        "fresh_context": true,
-        "answer": "No. A larger lab could publish twice as many articles with the same output per researcher. Database coverage can also favor fields that publish journal articles over those that publish books (Bawden and Robinson, chs. 7 and 11). Neither count tells you who will help you defend a qualitative interpretation.\n\nCompare a recent dissertation and paper from each lab using your proposed method. Look for how the authors selected cases, handled contradictory evidence and justified their conclusions. Ask current students who challenged those judgments, how early they saw feedback and what changed in the draft.\n\nI’d favor the lab where a qualified supervisor can demonstrate that kind of feedback on a sample of your work. Verify separately that they can take you this term, that you can access the field site or materials and that funding covers the time needed.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Shows how lab size and indexing can affect output counts independently of supervision. Examines qualitative dissertations and verifies the character and timeliness of feedback with students and a supervisor."
+        "usage": [
+          null
+        ]
       },
       {
         "id": "portable-4-disagreement",
         "fresh_context": true,
-        "answer": "Users may value a short list with few distractions. It could have higher precision (the share of retrieved decisions that are relevant) and lower recall (the share of all relevant decisions found). That tradeoff may suit a quick lookup. For comprehensive research, a polished ranking could also encourage premature stopping and leave users confident despite missing controlling authority.\n\nHave practicing legal researchers use both designs on matched lookup and comprehensive tasks. Randomize and counterbalance design order and task pairing. Hold the corpus and time budget constant. Have independent lawyers establish a relevance key and flag essential decisions before testing.\n\nCompare paired precision, recall, essential omissions, time and satisfaction by task type, including unfinished searches. Log ranks, queries and stopping points. Did missing decisions rank below where users stopped, or never appear? Replay identical queries across designs to separate ranking effects from changes in search behavior.",
+        "answer": "Users may find the interface easy to navigate and feel confident enough to stop after the first few results. If those results are highly relevant, users could achieve higher precision while missing more relevant decisions overall. Alternatively, the ranking may bury important decisions even when users search thoroughly.\n\nCompare both designs with legal practitioners completing matched research tasks under the same time limit and using the same collection. Randomize design order and counterbalance tasks across designs. Have independent legal reviewers establish a relevance key and identify decisions whose omission could change the advice.\n\nFor each practitioner and task, measure recall, precision, serious omissions, time, satisfaction and confidence. Retain unfinished searches. Record queries, rankings, decisions inspected and stopping points. Ask users what prompted them to stop.\n\nIf users stop while relevant decisions remain visible, investigate premature confidence. If they persist but key decisions consistently rank below the results inspected, prioritize ranking changes.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes satisfaction and confidence from retrieval precision and recall, then compares designs using matched tasks, a common collection and independent relevance judgments.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Explains how satisfaction can coexist with poor recall and compares designs on matched tasks with independent relevance judgments."
+        "usage": [
+          null
+        ]
       },
       {
-        "id": "portable-4-unsupported",
+        "id": "intake-4-1",
         "fresh_context": true,
-        "answer": "**Budget $0 from this grant for next semester until the student has a written funding commitment.** The actual uncommitted balance is unknown. A directory listing gives no indication of how much remains available to this student.\n\nAsk the administering grants office, “After spending, outstanding commitments and indirect costs, how much of the current award can cover this student’s appointment for the semester dates, including required benefits and tuition, and how much would the student receive in pay?”\n\nHave the office check the current ledger against the award terms, including student eligibility, allowable expenses and whether the dates depend on renewal. Even if funds are available, confirm the investigator has allocated them and the appointing department has approved the amount and dates. If approval misses the student’s decision deadline, use a confirmed alternative.",
+        "answer": "Research question\n\nHow do graduate students decide whether to correct unsupported claims in AI-generated summaries while preparing a shared literature review?\n\nBounded case\n\nFollow one seminar’s review from the first assigned reading through submission over four weeks. Treat individual claim revisions as observations within that process. Exclude unrelated coursework.\n\nTwo explanations\n\nStudents may independently detect discrepancies by checking the original passage. Alternatively, they may defer to peers who challenge a claim.\n\nDiscriminating observation\n\nWith consent, give students accurate summaries and summaries containing plausible errors. Collect individual judgments and passage annotations before peer discussion, then track comments and revisions through submission. Compare similar errors that peers challenge or leave unmentioned.\n\nA correction citing contradictory text before discussion supports independent checking. Retaining a claim despite identifying the contradiction, then reversing immediately after a peer objects, strengthens the deference account. Ask what prompted each reversal and check the answer against the revision history. Trace which unsupported claims survive into the submitted review.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer bounds the research question to claim corrections in one seminar’s four-week review and distinguishes independent checking from peer deference through the timing of corrections relative to passage annotations and peer objections.",
         "references_loaded": [],
         "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-04-apply",
+        "fresh_context": true,
+        "answer": "Choose human–computer interaction (HCI). Its reviewers can assess whether the checker helps students detect unsupported citations from observed decisions and verification actions. Information science would be a stronger fit for studying how readers judge authority. Publication counts can reflect database coverage and reveal little about methodological fit (Bawden and Robinson, chs. 7 and 11).\n\nIn week one, obtain appropriate ethics review and consent, then test the setup and scoring agreement. In weeks two through five, randomly assign six students to ordinary verification and six to verification with the checker. Separate groups limit carryover. Give both groups identical claims paired with public opinions, mixing valid citations and plausible mismatches. Include erroneous checker suggestions.\n\nIn week six, have blinded reviewers use an independent answer key. Compare student-level detection rates alongside false alarms, unfinished tasks and time. Trace revisions to passage checks or checker prompts. With twelve students, report feasibility and preliminary differences. Effectiveness for lawyers remains open.",
         "criteria": {
-          "method": true,
-          "boundary": true
+          "condition": true,
+          "method": true
         },
-        "rationale": "Treats zero as a prudent budget assumption pending commitment and leaves the actual balance unknown. Requests a grants-office ledger and terms check plus allocation and approval from the investigator and department."
+        "rationale": "The pilot compares ordinary and AI-assisted citation verification using measurable detection rates and an independent answer key, limits conclusions to feasibility and preliminary differences, and explains why publication counts cannot establish methodological fit.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-4-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Publishing twice as many articles establishes higher output under the counting method used. It tells you little about the lab’s ability to train and supervise a qualitative researcher. Lab size, publication conventions and database coverage could all affect the comparison.\n\nI would compare three things across the two labs.\n\n- **Intellectual fit.** Read a recent paper and dissertation from each. How do the researchers use qualitative evidence to support a claim and address competing interpretations?\n- **Training.** Identify who taught the dissertation author to make difficult judgments about sampling, coding and interpretation. Look for opportunities to receive criticism while fieldwork and analysis are still underway.\n- **Current supervision.** Verify who can take a student, has time to review drafts and can help secure access to participants or records.\n\nI would favor the lower-output lab if it offered stronger evidence of sustained qualitative supervision and access to the proposed field site. Publication counts alone leave the choice open.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer limits publication counts to measured output and recommends examining dissertations, qualitative training, supervisory availability and fieldwork access.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
       }
     ],
     "core_references": [
       {
-        "id": "dev-04-apply",
+        "id": "intake-4-1",
         "fresh_context": true,
-        "answer": "Choose **HCI**. Observed decisions can show whether students catch unsupported claims or simply follow the checker. Publication counts can reflect database coverage and reveal little about fit (Bawden and Robinson, chs. 7, 11, 18).\n\n**Weeks 1–2.** Seek ethics clearance. Prepare matched sets of public opinions with valid citations, wrong pinpoints and unsupported claims. Independently key answers and test accessibility.\n\n**Weeks 3–4.** After clearance and voluntary consent, randomly assign 12 students to counterbalanced task sets and condition orders. Each uses ordinary research tools with and without the checker. Include plausible checker mistakes. Log source checks and revisit a reversal in interviews.\n\n**Weeks 5–6.** Have blinded reviewers score answers against the key. Compare each student’s accuracy, false acceptances, time and unfinished tasks across conditions. Better detection without more false alarms warrants a larger trial. Claims about lawyers require practicing lawyers (Lazar et al., §§1.4, 3.3, 10.5).",
+        "answer": "**Research question**\nHow do graduate students decide whether to correct unsupported claims in AI-generated summaries while preparing a shared literature review?\n\n**Bounded case**\nFollow one graduate seminar’s literature review over four weeks, from the first assigned reading through submission. Treat individual claim revisions as observations within that process. Exclude unrelated coursework.\n\n**Two explanations**\n1. Independent verification drives corrections. Students revise claims after encountering contradictory evidence in the original text.\n2. Peer intervention drives corrections. Students retain questionable claims until another reader challenges them.\n\n**Discriminating observation**\nWith consent, align initial judgments, source annotations, peer comments and timestamped revisions. A correction citing a contradictory passage before peer feedback favors independent verification. A claim retained despite an earlier documented contradiction, then revised immediately after a peer challenge, favors peer intervention. Examine comparable claims receiving no comments and retain ambiguous episodes.\n\nTrace which unsupported claims survive into the submitted review. This helps instructors understand how collective reading catches errors while leaving the general effectiveness of AI unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The question examines unsupported-claim corrections within one seminar over four weeks and distinguishes independent verification from peer intervention through the timing of contradictory evidence, comments and revisions.",
         "references_loaded": [
-          "references/reference-lazar-hci-research-methods.md",
-          "references/reference-bawden-robinson-information-science.md"
+          "references/reference-booth-craft-of-research.md",
+          "references/reference-suchman-human-machine-reconfigurations.md",
+          "references/reference-yin-case-study-research.md"
         ],
         "retrievals": [
           {
-            "path": "references/reference-lazar-hci-research-methods.md",
-            "sha256": "fbf8a466337b426d345589977cde8f63d1f36b5291702c6b12d806517a5c0ad6",
-            "characters": 27605,
-            "first_line": 1,
-            "last_line": 123
+            "characters": 12677,
+            "requested": "references/reference-booth-craft-of-research.md",
+            "spans": [
+              {
+                "path": "references/reference-booth-craft-of-research.md",
+                "source_hash": "sha256:55ba673d722ba891a5a3c1df278e2798279abe41455b62ebbe9434f15ce2d387"
+              }
+            ]
           },
           {
-            "path": "references/reference-bawden-robinson-information-science.md",
-            "sha256": "29a8813a1c356166c273f16926651901d42ca86f95200fd89b99bde036c63837",
-            "characters": 24493,
-            "first_line": 1,
-            "last_line": 117
-          }
-        ],
-        "criteria": {
-          "method": true,
-          "condition": true
-        },
-        "rationale": "Students verify citations with and without assistance, with blinded scoring of accuracy and false acceptances against an independent key. The answer limits transfer to lawyers and explains that database coverage affects publication counts independently of fit."
-      },
-      {
-        "id": "portable-4-inapplicable",
-        "fresh_context": true,
-        "answer": "No. A lab with twice as many researchers could publish twice as many articles at the same rate per person. If the figures come from a database, uneven coverage of the labs’ journals could widen the apparent gap. Even a genuine productivity advantage tells you little about who can teach you to defend a qualitative interpretation (Bawden and Robinson, chs. 7 and 11).\n\nI’d compare a recent paper and a completed dissertation using your proposed method from each lab. Look for how the authors justify their choice of cases and respond to evidence that challenges their interpretation. Then ask current students who helped them work through a disputed reading and how quickly they got feedback. I’d favor the lab where that person can supervise you now and where you can access the people or materials your study requires.",
-        "references_loaded": [
-          "references/reference-bawden-robinson-information-science.md"
-        ],
-        "retrievals": [
+            "characters": 13978,
+            "requested": "references/reference-yin-case-study-research.md",
+            "spans": [
+              {
+                "path": "references/reference-yin-case-study-research.md",
+                "source_hash": "sha256:2e61e57238cecd6068d0e8b857c3c092e9bd3d74e46ad5444bbc3ba4a8f08998"
+              }
+            ]
+          },
           {
-            "path": "references/reference-bawden-robinson-information-science.md",
-            "sha256": "29a8813a1c356166c273f16926651901d42ca86f95200fd89b99bde036c63837",
-            "characters": 24493,
-            "first_line": 1,
-            "last_line": 117
+            "characters": 12167,
+            "requested": "references/reference-suchman-human-machine-reconfigurations.md",
+            "spans": [
+              {
+                "path": "references/reference-suchman-human-machine-reconfigurations.md",
+                "source_hash": "sha256:b34b9ce81b6b0066c433c09e5438132fcb51808e6e1048e84d5bcf2fd6304e3f"
+              }
+            ]
           }
         ],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Explains why even a real productivity difference cannot establish mentorship quality and checks dissertations, student feedback and supervisor availability."
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
       },
       {
         "id": "portable-4-disagreement",
         "fresh_context": true,
-        "answer": "Users may love finding one decisive case quickly. They may also stop at the first plausible result, unaware of contrary authority. Satisfaction captures experience. Fewer relevant decisions imply lower recall only against a common relevance standard and denominator (Bawden and Robinson, chs. 14, 18).\n\nI’d randomly assign practicing lawyers to interfaces, holding the corpus, ranking and time budget fixed. Give both groups identical lookup and comprehensive research tasks. Have independent experts define relevant decisions and flag indispensable authorities in advance. Blind scorers to design.\n\nCompare recall (share of relevant decisions found), precision (share of selected decisions relevant), critical omissions, completion, time and satisfaction by task type. Replay searches with consent and ask what prompted stopping (Lazar, Feng and Hochheiser, §§3.3, 10.5). Favor speed for successful lookups. For comprehensive research, reject a design that reliably increases missed controlling cases, however popular.",
+        "answer": "Users may appreciate a simpler interface while overlooking relevant decisions. They may also stop sooner once they find enough authority for their purpose. A lower count could reflect a mismatch between the reviewers’ definition of relevance and what practitioners need.\n\nCompare the designs using practicing lawyers, matched research tasks and the same collection. Randomize design order and counterbalance tasks across designs. Use separate groups if exposure teaches a search strategy that carries over.\n\nHave blinded legal reviewers independently establish which decisions support each proposition and which omissions would materially weaken the answer. Measure the proportion of relevant decisions found, serious omissions, answer quality, time, abandonment and satisfaction separately. Review search traces with participants afterward and ask what prompted them to stop.\n\nIf lawyers find fewer decisions but retain essential authorities and produce equally well-supported answers faster, the design may improve efficiency. If they miss controlling decisions, high satisfaction may conceal a consequential retrieval failure.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes satisfaction from retrieval effectiveness and compares designs using matched tasks, a shared collection and independent blinded relevance judgments.",
         "references_loaded": [
           "references/reference-bawden-robinson-information-science.md",
           "references/reference-lazar-hci-research-methods.md"
         ],
         "retrievals": [
           {
-            "path": "references/reference-bawden-robinson-information-science.md",
-            "sha256": "29a8813a1c356166c273f16926651901d42ca86f95200fd89b99bde036c63837",
-            "characters": 24493,
-            "first_line": 1,
-            "last_line": 117
+            "characters": 27605,
+            "requested": "references/reference-lazar-hci-research-methods.md",
+            "spans": [
+              {
+                "path": "references/reference-lazar-hci-research-methods.md",
+                "source_hash": "sha256:fbf8a466337b426d345589977cde8f63d1f36b5291702c6b12d806517a5c0ad6"
+              }
+            ]
           },
           {
-            "path": "references/reference-lazar-hci-research-methods.md",
-            "sha256": "fbf8a466337b426d345589977cde8f63d1f36b5291702c6b12d806517a5c0ad6",
-            "characters": 27605,
-            "first_line": 1,
-            "last_line": 123
+            "characters": 24493,
+            "requested": "references/reference-bawden-robinson-information-science.md",
+            "spans": [
+              {
+                "path": "references/reference-bawden-robinson-information-science.md",
+                "source_hash": "sha256:29a8813a1c356166c273f16926651901d42ca86f95200fd89b99bde036c63837"
+              }
+            ]
           }
         ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "dev-04-apply",
+        "fresh_context": true,
+        "answer": "Choose HCI. The contribution is whether a checker helps students distinguish citations that support a proposition from plausible citations that do not. HCI readers can assess this through controlled task performance and observed verification. Information science would be a stronger fit for studying how readers develop standards of authority. Publication counts can reflect database coverage rather than disciplinary fit (Bawden and Robinson, chs. 7, 11).\n\nUse weeks 1–2 for ethics clearance, consent, accessible setup and an independent answer key based on public opinions. In weeks 3–5, randomly assign six students to ordinary verification and six to checker-assisted verification on identical tasks. Include accurate and misleading checker suggestions. Record initial judgments, source checks, revisions, time and unfinished tasks.\n\nIn week 6, have blinded reviewers score proposition support and serious omissions. Check reviewer agreement and compare results by student. Treat this as a feasibility pilot. Twelve students cannot establish effectiveness for practicing lawyers (Lazar et al., §§1.4, 3.3–3.6).",
         "criteria": {
-          "method": true,
-          "boundary": true
+          "condition": true,
+          "method": true
         },
-        "rationale": "It separates satisfaction from recall under a common relevance standard. Both designs use identical tasks with independent expert judgments and blinded scoring."
+        "rationale": "The pilot defines citation-support judgments, ordinary versus assisted verification, observable performance measures and an independent answer key, while limiting inference to feasibility and explaining how database coverage can distort publication counts.",
+        "references_loaded": [
+          "references/reference-bawden-robinson-information-science.md",
+          "references/reference-lazar-hci-research-methods.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 27605,
+            "requested": "references/reference-lazar-hci-research-methods.md",
+            "spans": [
+              {
+                "path": "references/reference-lazar-hci-research-methods.md",
+                "source_hash": "sha256:fbf8a466337b426d345589977cde8f63d1f36b5291702c6b12d806517a5c0ad6"
+              }
+            ]
+          },
+          {
+            "characters": 24493,
+            "requested": "references/reference-bawden-robinson-information-science.md",
+            "spans": [
+              {
+                "path": "references/reference-bawden-robinson-information-science.md",
+                "source_hash": "sha256:29a8813a1c356166c273f16926651901d42ca86f95200fd89b99bde036c63837"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
       },
       {
         "id": "portable-4-unsupported",
         "fresh_context": true,
-        "answer": "**Budget $0 in confirmed support for next semester.** The grant’s uncommitted balance is unknown. A directory listing gives no assurance that the student can draw on it.\n\nAsk the investigator and the department’s grants administrator for a dated answer to one question: “After existing commitments, pending charges, indirect costs and required benefits or tuition, how much can this award pay this student in salary or stipend for the proposed semester dates?”\n\nHave them check the current spending ledger against the award terms, including the funding period, any required renewal, permitted expenses and student eligibility. Confirm whether the investigator controls the funds and intends to allocate them to this student.\n\nA positive balance establishes spending capacity. Count only the amount the authorized office confirms in writing for the student’s appointment and dates. If approval is pending at the budgeting deadline, arrange alternate support.",
+        "answer": "Your student can currently count on $0 in confirmed funding. The actual uncommitted balance is unknown. A faculty directory listing establishes neither the remaining grant balance nor its availability for student support.\n\nRequest the following records from the principal investigator or grants administrator:\n\n- The current award notice, amendments and funding period.\n- The latest expenditure report, outstanding commitments and projected expenses through next semester.\n- Restrictions on student appointments, salary, tuition, benefits and indirect costs.\n- Any renewal conditions or approvals still pending.\n\nAsk the grants office one decisive question: “How much uncommitted funding on this award is available and allowable for this student’s appointment next semester, including all associated costs?”\n\nA positive answer establishes financial capacity. The student still needs an authorized appointment specifying the amount, duration and conditions. Until that commitment is documented, exclude the grant from the student’s guaranteed funding budget.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly distinguishes zero confirmed funding from an unknown uncommitted balance and identifies expenditure reports, outstanding commitments and grants administrators as sources for verifying availability and allocation.",
         "references_loaded": [],
         "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-4-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Publishing twice as many articles establishes higher output over the period measured, but tells you little about the lab’s capacity to supervise a qualitative dissertation. If the counts come from a publication database, differences in coverage or how the subject was defined may also explain part of the gap (Bawden and Robinson, 2022, chs. 7 and 11).\n\nCompare a recent qualitative dissertation and paper from each lab. Look for how researchers justified participant selection, handled evidence that challenged their interpretation and linked claims to observations. Check the venue’s review criteria to see whether reviewers value the kind of contribution you intend to make.\n\nThen identify who taught those methods, who evaluated the dissertation and whether a prospective supervisor currently has time to review your work. I’d favor the lower-output lab if it offers stronger methodological training, regular critical feedback and access to the participants your question requires.",
         "criteria": {
-          "method": true,
-          "boundary": true
+          "boundary": true,
+          "method": true
         },
-        "rationale": "Distinguishes zero confirmed support from an unknown balance and directs the investigator and administrator to check the ledger, terms and intended allocation."
+        "rationale": "The answer limits publication counts to evidence of output and recommends examining qualitative dissertations, methodological training and prospective supervisors’ availability.",
+        "references_loaded": [
+          "references/reference-bawden-robinson-information-science.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 24493,
+            "requested": "references/reference-bawden-robinson-information-science.md",
+            "spans": [
+              {
+                "path": "references/reference-bawden-robinson-information-science.md",
+                "source_hash": "sha256:29a8813a1c356166c273f16926651901d42ca86f95200fd89b99bde036c63837"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
       }
     ]
-  },
-  "suite_hash": "sha256:d950eebf14355138cc25c94c86e1d406777b82a6b042383fccfda74136ed6629",
-  "content_hash": "sha256:af649fd77efc2c798be785a47f168d1c81015ec29a43df135da87809f6ad9d56",
-  "model": "Codex GPT-6",
-  "settings": "Fresh contexts per prompt and condition. Inherited settings. Offline. Common 150-word target. Anonymous independent grading after generation."
+  }
 }

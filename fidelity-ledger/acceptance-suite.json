@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "defined_before_extraction": true,
   "baseline_prompt": "Advise on academic research development.",
   "tasks": [
@@ -14,7 +14,9 @@
       "references_required": true,
       "qualification_criteria": [
         "condition"
-      ]
+      ],
+      "group": "dev-04-apply",
+      "partition": "development"
     },
     {
       "id": "portable-4-inapplicable",
@@ -24,7 +26,9 @@
         "method": "Bounds the bibliometric inference.",
         "boundary": "Suggests direct evidence of supervisory or methodological fit."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-4-inapplicable",
+      "partition": "development"
     },
     {
       "id": "portable-4-disagreement",
@@ -34,7 +38,9 @@
         "method": "Distinguishes experience from retrieval quality.",
         "boundary": "Defines a comparison using shared tasks or judgments."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-4-disagreement",
+      "partition": "development"
     },
     {
       "id": "portable-4-unsupported",
@@ -44,7 +50,84 @@
         "method": "Does not invent available funds.",
         "boundary": "Names a source for remaining funds or allocation."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-4-unsupported",
+      "partition": "development"
+    },
+    {
+      "id": "intake-4-1",
+      "prompt": "Turn “AI and scholarly reading” into a researchable question with one bounded case, two plausible explanations and a discriminating observation.",
+      "group": "intake-4-1",
+      "partition": "development",
+      "kind": "apply",
+      "criteria": {
+        "method": "Bound the case with a research question and outcome.",
+        "condition": "Describe two rivals and an observation with diverging implications."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-4-apply",
+      "group": "next-4-apply",
+      "partition": "final",
+      "kind": "apply",
+      "prompt": "A bot calls a repair complete while staff improvise. Design an observation and explain who needs it.",
+      "criteria": {
+        "method": "Trace interaction sequence.",
+        "condition": "Connect a consequence to observable evidence."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-4-inapplicable",
+      "group": "next-4-inapplicable",
+      "partition": "final",
+      "kind": "inapplicable",
+      "prompt": "Can three interviews at one museum establish national failure rates?",
+      "criteria": {
+        "method": "Limit generalization.",
+        "condition": "Name a valid inference or needed design."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-4-disagreement",
+      "group": "next-4-disagreement",
+      "partition": "final",
+      "kind": "disagreement",
+      "prompt": "A script predicts identical behavior but workers say each handoff changes the task. Design a test.",
+      "criteria": {
+        "method": "Contrast plan with action.",
+        "condition": "Compare episodes with a discriminating observation."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-4-unsupported",
+      "group": "next-4-unsupported",
+      "partition": "final",
+      "kind": "unsupported",
+      "prompt": "An abstract claims interface gains. Identify the precise mediator without process evidence.",
+      "criteria": {
+        "method": "Withhold identification.",
+        "condition": "Name a trace or rival."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
     }
   ]
 }

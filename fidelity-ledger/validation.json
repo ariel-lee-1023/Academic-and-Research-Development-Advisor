@@ -1,6 +1,8 @@
 {
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "SKILL.md body is ~3,816 tokens, above its ~3,325 planning estimate (300 + 75x5 + 350x5 + 900 + index) by more than the 10% comparison band. Necessary supported content may exceed it."
+  ],
   "facts": {
     "skill_root": ".",
     "discovery_entry": ".agents/skills/academic-and-research-development-advisor",
@@ -12,9 +14,9 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 2367,
-    "master_budget": 2750,
-    "master_capabilities": 4,
+    "master_body_tokens": 3816,
+    "master_budget": 3325,
+    "master_capabilities": 5,
     "master_guideline": 4500,
     "budget_kind": "advisory",
     "references": {
@@ -28,6 +30,16 @@
         "sections": 19,
         "budget": 9838
       },
+      "reference-booth-craft-of-research.md": {
+        "tokens": 3169,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 18,
+        "budget": 9664
+      },
       "reference-lazar-hci-research-methods.md": {
         "tokens": 6901,
         "guideline": 14000,
@@ -37,8 +49,28 @@
         "type": "text",
         "sections": 16,
         "budget": 9300
+      },
+      "reference-suchman-human-machine-reconfigurations.md": {
+        "tokens": 3041,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 15,
+        "budget": 9109
+      },
+      "reference-yin-case-study-research.md": {
+        "tokens": 3494,
+        "guideline": 19500,
+        "cap": 19500,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "technical",
+        "sections": 6,
+        "budget": 9100
       }
     },
-    "books": 2
+    "books": 5
   }
 }

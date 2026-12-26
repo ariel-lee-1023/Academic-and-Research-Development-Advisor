@@ -1,0 +1,26 @@
+{
+  "suchman-human-machine-reconfigurations": {
+    "unique_lines": 291,
+    "repeated_lines": 8,
+    "input_tokens": 14413,
+    "unresolved": [],
+    "coverage_fraction": 0.07346629638980055,
+    "budget_alert": true
+  },
+  "booth-craft-of-research": {
+    "unique_lines": 1030,
+    "repeated_lines": 6,
+    "input_tokens": 17208,
+    "unresolved": [],
+    "coverage_fraction": 0.1679986951557658,
+    "budget_alert": true
+  },
+  "yin-case-study-research": {
+    "unique_lines": 660,
+    "repeated_lines": 17,
+    "input_tokens": 18076,
+    "unresolved": [],
+    "coverage_fraction": 0.0866938132142388,
+    "budget_alert": true
+  }
+}

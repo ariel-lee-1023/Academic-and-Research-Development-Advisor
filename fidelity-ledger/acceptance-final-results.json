@@ -1,0 +1,349 @@
+{
+  "suite_hash": "sha256:e7c1ca16de77a7571e4ffcc91fc72b1ed97b075df56343994b74065161f04019",
+  "content_hash": "sha256:c85fc370ee40db5e7164b72aef6b10225c8ddd6acfa2e7c16bbd3c4f027c53ee",
+  "model": "gpt-6.3-astra",
+  "baseline_prompt": "Advise on academic research development.",
+  "phase": "final",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:41b486370d71bedd2cf38e3b93ce15c932065dac07479bf908c664ee7437622c",
+  "runs": {
+    "core_references": [
+      {
+        "id": "next-4-disagreement",
+        "fresh_context": true,
+        "answer": "Ask whether workers following the same script change their next action in response to information established during a handoff.\n\nObserve one team’s handoffs over four weeks. Select comparable episodes using the same script version and recorded task state, including smooth, disputed and abandoned transfers. With consent, synchronize conversations, gestures, screen activity, system logs and subsequent work.\n\nSpecify competing predictions in advance. The script predicts identical next actions under matched conditions. The workers’ account predicts that a clarification or newly disclosed constraint changes what the recipient treats as complete and what they do next.\n\nLook especially for occasions when the system registers identical inputs but recipients receive different verbal instructions. Trace whether subsequent actions diverge, who initiates repair and whether the difference persists. Ask recipients afterward what informed their decision. Check their accounts against the recordings.\n\nRepeated divergence following clarification weakens the script’s prediction. Consistent behavior despite consequential clarifications weakens the workers’ account. Keep unexpected practices open to recoding (Suchman, chs. 8–10; Yin, ch. 5).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The test contrasts scripted predictions with observed actions and compares matched episodes to determine whether differing verbal clarifications produce divergent behavior.",
+        "references_loaded": [
+          "references/reference-booth-craft-of-research.md",
+          "references/reference-lazar-hci-research-methods.md",
+          "references/reference-suchman-human-machine-reconfigurations.md",
+          "references/reference-yin-case-study-research.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 12677,
+            "requested": "references/reference-booth-craft-of-research.md",
+            "spans": [
+              {
+                "path": "references/reference-booth-craft-of-research.md",
+                "source_hash": "sha256:55ba673d722ba891a5a3c1df278e2798279abe41455b62ebbe9434f15ce2d387"
+              }
+            ]
+          },
+          {
+            "characters": 13978,
+            "requested": "references/reference-yin-case-study-research.md",
+            "spans": [
+              {
+                "path": "references/reference-yin-case-study-research.md",
+                "source_hash": "sha256:2e61e57238cecd6068d0e8b857c3c092e9bd3d74e46ad5444bbc3ba4a8f08998"
+              }
+            ]
+          },
+          {
+            "characters": 12167,
+            "requested": "references/reference-suchman-human-machine-reconfigurations.md",
+            "spans": [
+              {
+                "path": "references/reference-suchman-human-machine-reconfigurations.md",
+                "source_hash": "sha256:b34b9ce81b6b0066c433c09e5438132fcb51808e6e1048e84d5bcf2fd6304e3f"
+              }
+            ]
+          },
+          {
+            "characters": 27605,
+            "requested": "references/reference-lazar-hci-research-methods.md",
+            "spans": [
+              {
+                "path": "references/reference-lazar-hci-research-methods.md",
+                "source_hash": "sha256:fbf8a466337b426d345589977cde8f63d1f36b5291702c6b12d806517a5c0ad6"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-4-unsupported",
+        "fresh_context": true,
+        "answer": "The precise mediator is unidentified. An interface gain is an outcome. Even a randomized comparison establishing that the interface caused the gain would leave the mechanism unresolved.\n\nFor example, if users completed tasks faster, reduced search effort and less verification could both explain the result. They have different implications for design and reliability.\n\nTo distinguish them, record search steps, verification actions, revisions, errors and abandonment on matched tasks. Reduced search effort predicts fewer search steps with verification preserved. Reduced verification predicts fewer checks, potentially accompanied by more undetected errors. Review specific episodes with participants to clarify ambiguous traces. Establishing causal mediation would require additional assumptions or experimental manipulation of the proposed mechanism.\n\nRevise the abstract to report the measured gain and identify candidate mechanisms as hypotheses. The evidence supports no precise attribution yet (Lazar, Feng and Hochheiser, §§2.1–2.5, 12.2–12.6; Booth et al., §§8.5, 9.4–9.5).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly withholds mediator identification and distinguishes rival explanations through observable search steps, verification actions and errors.",
+        "references_loaded": [
+          "references/reference-booth-craft-of-research.md",
+          "references/reference-lazar-hci-research-methods.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 27605,
+            "requested": "references/reference-lazar-hci-research-methods.md",
+            "spans": [
+              {
+                "path": "references/reference-lazar-hci-research-methods.md",
+                "source_hash": "sha256:fbf8a466337b426d345589977cde8f63d1f36b5291702c6b12d806517a5c0ad6"
+              }
+            ]
+          },
+          {
+            "characters": 12677,
+            "requested": "references/reference-booth-craft-of-research.md",
+            "spans": [
+              {
+                "path": "references/reference-booth-craft-of-research.md",
+                "source_hash": "sha256:55ba673d722ba891a5a3c1df278e2798279abe41455b62ebbe9434f15ce2d387"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-4-apply",
+        "fresh_context": true,
+        "answer": "How does a bot’s “complete” status come to agree or conflict with staff judgments that a repair is finished? Service managers need to know whether closure records conceal unfinished work or extra labor. Designers need to know what the bot can detect.\n\nWith consent, follow one team’s repairs for two weeks, from initial report through the next check of whether the fix held. Compare improvised repairs with similar routine ones. Preserve the instructions in force and record who could consult them.\n\nSynchronize staff talk and actions, registered inputs, visible responses and documented reasons for those responses. Mark inaccessible system behavior unknown (Suchman, ch. 8, fig. 8.2).\n\nLocate the first disagreement. Who noticed it? Ask afterward, “What told you the repair was finished?” Check answers against timestamps and the repair outcome. A successful check before closure weakens the premature-closure account. Success only after an unrecorded intervention suggests whose work the closure record conceals. Retain abandoned and unverified repairs separately.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer traces synchronized staff and system interactions from report through verification and links concealed labor to successful repair only after an unrecorded intervention.",
+        "references_loaded": [
+          "references/reference-booth-craft-of-research.md",
+          "references/reference-lazar-hci-research-methods.md",
+          "references/reference-suchman-human-machine-reconfigurations.md",
+          "references/reference-yin-case-study-research.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 12677,
+            "requested": "references/reference-booth-craft-of-research.md",
+            "spans": [
+              {
+                "path": "references/reference-booth-craft-of-research.md",
+                "source_hash": "sha256:55ba673d722ba891a5a3c1df278e2798279abe41455b62ebbe9434f15ce2d387"
+              }
+            ]
+          },
+          {
+            "characters": 13978,
+            "requested": "references/reference-yin-case-study-research.md",
+            "spans": [
+              {
+                "path": "references/reference-yin-case-study-research.md",
+                "source_hash": "sha256:2e61e57238cecd6068d0e8b857c3c092e9bd3d74e46ad5444bbc3ba4a8f08998"
+              }
+            ]
+          },
+          {
+            "characters": 12167,
+            "requested": "references/reference-suchman-human-machine-reconfigurations.md",
+            "spans": [
+              {
+                "path": "references/reference-suchman-human-machine-reconfigurations.md",
+                "source_hash": "sha256:b34b9ce81b6b0066c433c09e5438132fcb51808e6e1048e84d5bcf2fd6304e3f"
+              }
+            ]
+          },
+          {
+            "characters": 27605,
+            "requested": "references/reference-lazar-hci-research-methods.md",
+            "spans": [
+              {
+                "path": "references/reference-lazar-hci-research-methods.md",
+                "source_hash": "sha256:fbf8a466337b426d345589977cde8f63d1f36b5291702c6b12d806517a5c0ad6"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-4-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Three interviews at one museum can document what those interviewees experienced and suggest why failures occurred. They cannot establish how often failures occur nationally. Even unanimous agreement would leave two questions unanswered: how many opportunities for failure were there, and how well does this museum represent others?\n\nFirst define the rate. The percentage of museums experiencing at least one failure in a year and the percentage of attempted tasks that fail require different denominators and sampling plans.\n\nUse the interviews to refine the definition of failure and identify incidents that routine records may miss. For a national estimate, draw a probability sample from a national list of eligible museums, check its coverage, and collect comparable counts over a common period. For a task-level rate, include abandoned attempts and account for tasks clustered within museums. Report nonresponse and uncertainty (Lazar, Feng and Hochheiser, §§5.1–5.5).\n\nThe museum case can still help explain how failures arise (Yin, chs. 2–5).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer limits inference to interviewees’ experiences and specifies probability sampling, appropriate denominators and comparable measurements for national estimates.",
+        "references_loaded": [
+          "references/reference-lazar-hci-research-methods.md",
+          "references/reference-yin-case-study-research.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 27605,
+            "requested": "references/reference-lazar-hci-research-methods.md",
+            "spans": [
+              {
+                "path": "references/reference-lazar-hci-research-methods.md",
+                "source_hash": "sha256:fbf8a466337b426d345589977cde8f63d1f36b5291702c6b12d806517a5c0ad6"
+              }
+            ]
+          },
+          {
+            "characters": 13978,
+            "requested": "references/reference-yin-case-study-research.md",
+            "spans": [
+              {
+                "path": "references/reference-yin-case-study-research.md",
+                "source_hash": "sha256:2e61e57238cecd6068d0e8b857c3c092e9bd3d74e46ad5444bbc3ba4a8f08998"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "next-4-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Three interviews at one museum cannot establish a national failure rate. They can document failures participants describe, suggest why they occurred and help identify what a national study should measure.\n\nFirst, define what counts as failure and what goes in the denominator. The percentage of museums experiencing at least one failure in a year answers a different question from the percentage of attempts that fail. Three interviewees at one museum still represent only one site.\n\nFor a national estimate, define the target population and time period, select a probability sample of museums, and collect comparable records of failures and total eligible events if estimating a rate per attempt. Account for nonresponse and report uncertainty.\n\nUse the interviews to pilot the definition. Ask each participant to describe a specific incident, then compare their accounts with available records to see whether they describe separate failures or the same event.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly rejects national generalization, identifies valid interview-based inferences and specifies a probability-sampling design for national estimates.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-4-apply",
+        "fresh_context": true,
+        "answer": "Service managers need to know whether they can rely on the bot’s completion signal. Designers need to see which staff interventions the bot leaves invisible.\n\nFollow one team’s repairs for two weeks. Ask whether the bot declares completion after service returns or whether staff must still restore it. Agree with staff on an observable test of restored service.\n\nWith permission, preserve the instructions in force and who could consult them. For each improvised repair and a comparable routine one, align staff actions and conversations, bot inputs, displayed messages and service checks from before the first difficulty through the outcome. Mark inaccessible system behavior unknown. Retain abandoned and unobserved episodes separately.\n\nAsk staff afterward what prompted the next action. Check their accounts against the sequence. A failed service check after closure followed by a successful check after staff intervention supports premature closure. If service already worked, investigate what other problem the improvisation solved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer traces staff actions, conversations, bot messages and service checks chronologically, linking premature closure to a failed check followed by successful staff intervention.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-4-disagreement",
+        "fresh_context": true,
+        "answer": "In one workplace, follow repeated handoffs under the same script version for two weeks. Ask whether circumstances introduced at handoff change what workers treat as the next required action.\n\nBefore observation, identify the action the script predicts and what would count as a departure. Compare handoffs at the same step with and without a locally relevant complication. Include smooth, abandoned and repaired episodes.\n\nWith consent, align the handoff conversation, gestures, working documents, system inputs, visible responses and subsequent actions. Record who first noticed a discrepancy and how work resumed. Afterward, ask each worker separately, “What made that the next step?” Check their accounts against the sequence.\n\nThe script account gains support if workers take the predicted action despite differing circumstances. The workers’ account gains support if a handoff detail repeatedly changes the next action and explains why it works. Identical completion records could conceal substantial coordination. Revisit any coding that labels successful adaptations as errors.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer contrasts scripted predictions with observed actions and compares handoffs with and without complications to determine whether circumstances systematically change the next action.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-4-unsupported",
+        "fresh_context": true,
+        "answer": "The precise mediator is unidentified. The abstract reports a gain, but the outcome alone cannot establish how the interface produced it. Even a randomized comparison could establish an overall effect while leaving the mechanism unresolved.\n\nIf the reported gain is faster completion, two plausible explanations are reduced search effort and less verification. The first predicts that users locate relevant material sooner while maintaining their checking practices. The second predicts that users spend less time checking material after finding it, potentially allowing more errors through.\n\nTo distinguish them, compare matched tasks and record when users first locate relevant material, what they verify, when they revise their judgments and which errors survive. Include unfinished tasks. Independently vary the accuracy of suggestions to test whether users still detect plausible mistakes.\n\nUntil such evidence is available, describe reduced search effort and reduced verification as competing hypotheses. Neither can be identified as the mediator from the reported gain alone.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly withholds mediator identification and proposes observable traces that distinguish reduced search effort from reduced verification.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "id": "next-4-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Three interviews at one museum cannot establish national failure rates. They can provide evidence about participants’ experiences at that museum, identify possible causes of failure, and generate hypotheses for further research.\n\nA national failure rate requires a clear definition of failure, a specified time period, and a denominator identifying all eligible cases at risk of failure. It also requires data that support generalization to the national population. Interviewing more people at the same museum would still leave the question of national representativeness unresolved.\n\nYou have two defensible research options. For a qualitative case study, narrow the research question to how participants at the museum experience and explain failure. For a national estimate, use comprehensive national records or collect standardized outcome data from a representative sample of museums and eligible cases.\n\nThe three interviews could inform that larger study by helping refine definitions, identify relevant variables, and develop data collection instruments.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer rejects national generalization, identifies valid inferences about participants’ experiences, and specifies representative sampling or comprehensive national records for estimating national rates.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-4-apply",
+        "fresh_context": true,
+        "answer": "Observe what happens between the bot’s declaration that a repair is complete and the point when staff can resume ordinary work. The research question is how staff recognize and resolve any gap between those two moments.\n\nFollow a series of repairs, including cases where staff resume work immediately. Record when the bot declares completion, what staff check, what they do next, whom they consult, and how long each step takes. Note any workaround still in use when observation ends. Afterward, ask staff what told them the repair had succeeded or what remained unresolved. Compare their accounts with the observed sequence.\n\nFrontline staff need the findings to make otherwise unrecorded work visible. Repair supervisors need to know when a case requires follow-up and who takes responsibility. Bot designers need examples of what the completion signal misses so they can assess whether it should trigger a final check before the case closes.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The observation traces staff actions from the bot’s declaration through work resumption and connects observed workarounds and missed completion checks to follow-up and design decisions.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-4-unsupported",
+        "fresh_context": true,
+        "answer": "The precise mediator cannot be identified from the reported interface gains alone. The abstract describes an outcome but provides no evidence establishing the process through which the interface produced that outcome.\n\nPotential mediators might include reduced cognitive load, improved information visibility, or more efficient navigation. These are competing hypotheses, and the supplied information gives no basis for privileging one over another.\n\nFor research development, distinguish the observed gain from the proposed explanatory mechanism. Specify a theoretically motivated mediator, explain how the interface is expected to influence it, and identify measurable indicators of that process. A subsequent study should establish temporal ordering, assess plausible alternative explanations, and test the hypothesized indirect effect under appropriate causal assumptions.\n\nThe abstract should limit its conclusion to the reported performance gains and explicitly characterize the underlying mechanism as unresolved. A precise mediation claim requires additional evidence.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly withholds mediator identification and names competing explanations involving cognitive load, information visibility, and navigation efficiency.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-4-disagreement",
+        "fresh_context": true,
+        "answer": "Use a randomized handoff experiment to test whether the same script produces equivalent behavior across workers.\n\nGive multiple teams identical starting materials and the same script. Randomly assign tasks to three conditions: one worker completes all stages, successive workers exchange only scripted information, or successive workers conduct their usual handoffs. Keep stage boundaries and available time constant. Rotate workers across conditions using comparable tasks.\n\nBefore each stage, privately record what the worker understands the task to be, what counts as success, and what they intend to do next. Collect intermediate outputs and handoff communications. Have independent reviewers, unaware of condition, code changes in goals, constraints, and actions.\n\nPreregister a meaningful tolerance for behavioral differences. Compare changes across stage boundaries and whether they accumulate over successive handoffs. Test equivalence directly. If interpretations shift while actions remain equivalent, the workers’ account and the script’s prediction may both hold.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer tests the script’s prediction against observed actions across handoff conditions and distinguishes changes in task interpretation from behavioral differences.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ]
+  }
+}
