@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "id": "B08",
+      "title": "Research Methods in Human-Computer Interaction — Jonathan Lazar, Jinjuan Heidi Feng and Harry Hochheiser",
+      "language": "English",
+      "raw_sha256": "ff8733647d0c1e6f8adbce0373eb3436530371df6d5c22417df91bad87b71b0b",
+      "lines": 15856,
+      "bytes": 1817078,
+      "reference_sha256": "fbf8a466337b426d345589977cde8f63d1f36b5291702c6b12d806517a5c0ad6",
+      "tokens": 6901,
+      "original_sha256": "d7089cf65bfa53e56374591570b608130d0ec5fecb5b928e3d8466508274012c",
+      "edition": "Morgan Kaufmann 2nd ed. 2017",
+      "written_language": "English",
+      "reference": "references/reference-lazar-hci-research-methods.md",
+      "original_format": "EPUB",
+      "reading_id": "8"
+    },
+    {
+      "id": "B09",
+      "title": "Introduction to Information Science — David Bawden and Lyn Robinson",
+      "language": "English",
+      "raw_sha256": "9554032acae88f6bcd789d05df3a3b8e43df1dbdcb3edf81c94ef29d26e504bf",
+      "lines": 9608,
+      "bytes": 1009841,
+      "reference_sha256": "29a8813a1c356166c273f16926651901d42ca86f95200fd89b99bde036c63837",
+      "tokens": 6123,
+      "original_sha256": "5a4c01df71cb54772c315dbcfceae75070cb42c8f1a0ed286ad224eba976ccac",
+      "edition": "Facet 2nd ed. 2022",
+      "written_language": "English",
+      "reference": "references/reference-bawden-robinson-information-science.md",
+      "original_format": "EPUB",
+      "reading_id": "9"
+    }
+  ],
+  "scope": "English study references. SHA-256 for supplied Markdown, original edition and reference. Historical source numbers retained. No books are distributed."
+}

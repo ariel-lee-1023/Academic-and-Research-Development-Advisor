@@ -1,0 +1,18 @@
+{
+  "8": {
+    "unique_lines": 15856,
+    "repeated_lines": 0,
+    "input_tokens": 424649,
+    "unresolved": [],
+    "coverage_fraction": 1.0,
+    "budget_alert": true
+  },
+  "9": {
+    "unique_lines": 9608,
+    "repeated_lines": 0,
+    "input_tokens": 237427,
+    "unresolved": [],
+    "coverage_fraction": 1.0,
+    "budget_alert": true
+  }
+}

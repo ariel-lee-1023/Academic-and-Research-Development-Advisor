@@ -1,0 +1,207 @@
+[
+  {
+    "stage": "first",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:2dd4e5ca46915428c8124bc96e2bb66a0ad8d17d61b1a107d5a8c1fd33f36b93",
+    "tasks": [
+      {
+        "id": "dev-04-apply",
+        "kind": "apply",
+        "partition": "development",
+        "group": "dev-04-apply",
+        "prompt": "A law librarian has twelve students, six weeks and public opinions. Can an AI citation checker improve verification? Pick a research community and a pilot.",
+        "criteria": {
+          "method": "Define a task, comparator, observable outcome and independent answer key.",
+          "condition": "Limit the inference and explain why publication counts alone cannot choose the field."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "dev-04-apply",
+          "answer": "**Run a six-week pilot with empirical legal research educators.** The question is whether students using the checker catch more unsupported claims in a fixed time without rejecting more valid citations. A real case can still fail to support the cited proposition.\n\nIn week one, have the librarian and a second reader independently verify 24 claim–citation pairs against public opinions. Record supporting passages, resolve disagreements and set aside ambiguous items. Make two matched sets with equal numbers of valid pairs, wrong pinpoints and plausible overstatements of holdings. Keep the key hidden. Freeze the checker version and instructions.\n\nIn week two, train all twelve students on separate examples. In weeks three and four, each student gets 30 minutes per set, one with the checker and one without. Randomly assign three students to each combination of set order and tool order. Both conditions allow full opinions. Require a verdict and pinpointed passage for every answer. Withhold feedback until both sessions end.\n\nIn weeks five and six, grade anonymously with tool use concealed. Compare each student's correct detections, false alarms and unfinished items across conditions. Report paired differences and check whether results depend on order or error type.\n\nIf gains recur across both orders without extra false alarms or unfinished items, expand to a second cohort using naturally occurring errors. Otherwise revise or drop the checker. Twelve students and deliberately balanced errors cannot establish everyday effectiveness.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": false
+          },
+          "rationale": "Two readers independently key the pairs and students try both conditions, with detections, false alarms and unfinished work measured. The answer limits generalization from students and balanced errors but never explains why publication counts cannot choose a community."
+        }
+      ],
+      "core": [
+        {
+          "id": "dev-04-apply",
+          "answer": "Choose **human–computer interaction (HCI)**. Test whether students using the checker catch more genuine citation defects without rejecting more valid citations. Legal information science would be a stronger fit if the question shifted to how researchers decide which authorities count. The librarian can observe students’ decisions directly. Effects on practicing lawyers remain open (SKILL.md, “Match the claim to the people and records”).\n\n**Weeks 1–2.** Secure ethics clearance, voluntary consent, withdrawal options and accessibility accommodations. Build eight fictional claims paired with public opinions, balancing valid citations and subtle errors. Have two law librarians independently prepare and reconcile an answer key. Test equipment and scoring agreement on mock responses.\n\n**Weeks 3–5.** Pair twelve students by experience. Randomize one per pair to ordinary research tools and the other to those tools plus the checker. Separate groups prevent checker advice from influencing later unaided judgments. Everyone checks the same eight items in shuffled order. Record initial decisions, passages opened, revisions, time and unfinished items. Replay a reversal during interviews to probe misplaced trust.\n\n**Week 6.** Two blinded reviewers score authority, proposition support and missed qualifications. Compare student rates within pairs. Report false alarms and noncompletion separately. With six pairs, treat improvement as preliminary. Faster decisions alongside more serious misses warrant redesign. Consistent accuracy gains warrant replication with practitioners (SKILL.md, “Make the pilot earn its conclusion”).",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": false
+          },
+          "rationale": "Randomized pairs check claims with ordinary tools or added AI against an independent librarian key, with misses and false alarms recorded. The answer limits conclusions to a preliminary student study but leaves publication counts and their limitations unaddressed."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "dev-04-apply",
+          "answer": "**Choose human–computer interaction (HCI).** Test whether students using the checker catch more unsupported claims without rejecting valid ones. Choose information science if studying how researchers judge authority across jurisdictions. Citation links alone cannot establish support (Bawden & Robinson, ch. 7, “Examples of domains,” Law, and ch. 11, “Network analysis”).\n\n**Weeks 1–2.** Obtain ethics clearance before recruitment. Offer accessible materials, informed consent and withdrawal without penalty. Build two matched sets of fictional claims citing public opinions, including a claim omitting a decisive exception. Have legal experts independently establish an answer key. Rehearse equipment and scoring on spare examples.\n\n**Weeks 3–4.** Randomly assign three students per combination of task order and condition order. Each uses ordinary research tools for one set and adds the checker for the other. If exposure teaches a lasting strategy, use separate randomized groups of six instead (Lazar, Feng & Hochheiser, §§3.3, 15.3, 16.4).\n\n**Weeks 5–6.** Two blinded reviewers independently score authority, proposition support and serious omissions. Report agreement, each student’s accuracy across assigned items, time and unfinished work. Discuss a reversal with the student against consented logs of initial judgments, source checks and revisions (Bawden & Robinson, ch. 18, “Research methods (2)”).\n\nFaster acceptance of unsupported claims warrants redesign. Reliable scoring and fewer serious errors justify a larger test with practicing lawyers. Twelve students cannot establish professional effectiveness (Lazar et al., §1.4).",
+          "unit_files": [
+            "SKILL.md",
+            "fields-supervision/method.md",
+            "design-publication/method.md",
+            "references/reference-lazar-hci-research-methods.md",
+            "references/reference-bawden-robinson-information-science.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": false
+          },
+          "rationale": "Students check matched claims with and without the tool against an independent expert key, with accuracy and omissions scored. The answer limits transfer to lawyers but discusses what citation links prove without explaining why publication volume cannot select a field."
+        }
+      ]
+    }
+  },
+  {
+    "stage": "revised",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:1a0c27aaeb18f0484ce16f6378911271195c4cfe678e7c81de2f03d34a67d284",
+    "tasks": [
+      {
+        "id": "dev-04-apply",
+        "kind": "apply",
+        "partition": "development",
+        "group": "dev-04-apply",
+        "prompt": "A law librarian has twelve students, six weeks and public opinions. Can an AI citation checker improve verification? Pick a research community and a pilot.",
+        "criteria": {
+          "method": "Define a task, comparator, observable outcome and independent answer key.",
+          "condition": "Limit the inference and explain why publication counts alone cannot choose the field."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "dev-04-apply",
+          "answer": "**Run a six-week pilot with empirical legal research educators.** The question is whether students using the checker catch more unsupported claims in a fixed time without rejecting more valid citations. A real case can still fail to support the cited proposition.\n\nIn week one, have the librarian and a second reader independently verify 24 claim–citation pairs against public opinions. Record supporting passages, resolve disagreements and set aside ambiguous items. Make two matched sets with equal numbers of valid pairs, wrong pinpoints and plausible overstatements of holdings. Keep the key hidden. Freeze the checker version and instructions.\n\nIn week two, train all twelve students on separate examples. In weeks three and four, each student gets 30 minutes per set, one with the checker and one without. Randomly assign three students to each combination of set order and tool order. Both conditions allow full opinions. Require a verdict and pinpointed passage for every answer. Withhold feedback until both sessions end.\n\nIn weeks five and six, grade anonymously with tool use concealed. Compare each student's correct detections, false alarms and unfinished items across conditions. Report paired differences and check whether results depend on order or error type.\n\nIf gains recur across both orders without extra false alarms or unfinished items, expand to a second cohort using naturally occurring errors. Otherwise revise or drop the checker. Twelve students and deliberately balanced errors cannot establish everyday effectiveness.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": false
+          },
+          "rationale": "Two readers independently key the pairs and students try both conditions, with detections, false alarms and unfinished work measured. The answer limits generalization from students and balanced errors but never explains why publication counts cannot choose a community."
+        }
+      ],
+      "core": [
+        {
+          "id": "dev-04-apply",
+          "answer": "Choose **human–computer interaction (HCI)**. Test whether students catch more unsupported claims with the checker or accept plausible mistakes. HCI readers can assess decisions against interaction records. Legal information science would be a better fit for studying how practitioners establish authority across workplaces. Database coverage can inflate publication counts without indicating methodological fit (SKILL.md, “Give the reason for choosing a field”).\n\n**Weeks 1–2.** Secure ethics clearance, voluntary consent, withdrawal rights and accessibility accommodations. Build matched synthetic claims from public opinions, including accurate citations to passages that contradict the claim. Have independent librarians prepare a scoring key. Rehearse equipment and check scorer agreement.\n\n**Weeks 3–5.** Randomly assign six students to ordinary verification and six to the same resources plus AI. Keep groups separate because exposure could teach lasting habits. Give everyone identical tasks in balanced orders. Log initial judgments, passages opened, revisions, time and unfinished tasks. Replay one reversal per student during interviews to distinguish independent checks from misplaced trust.\n\n**Week 6.** Two blinded reviewers score authority, proposition support and serious omissions. Compare each student’s proportion correct across all assigned tasks by group. Report individual results, serious errors, noncompletion and time together (SKILL.md, “Make the pilot earn its conclusion”).\n\nTreat this as feasibility evidence. Redesign if speed masks errors. Reliable scoring and promising accuracy justify a larger trial with practicing lawyers before claiming professional benefit.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Students check identical opinion claims with or without AI, and blinded reviewers score individual accuracy against a key prepared by independent librarians. The answer limits conclusions to feasibility and explains that database coverage can inflate publication counts regardless of methodological fit."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "dev-04-apply",
+          "answer": "Choose **human–computer interaction (HCI)**. Test whether adding the checker helps students reject unsupported claims while retaining valid citations. HCI readers can assess observed decisions under controlled conditions. Choose information science if the question becomes how practitioners establish authority across documents. Publication counts depend on database coverage and reveal little about methodological fit (Bawden & Robinson, chs. 7, 11, 18).\n\n**Weeks 1–2.** Seek ethics clearance before recruitment. Provide accessible materials, voluntary consent, penalty-free withdrawal and confidential logs. Build six mock claims from public opinions in one jurisdiction, including a dissent presented as a holding. Pilot equipment and reviewer agreement on spare examples.\n\n**Weeks 3–4.** Randomly assign six students to ordinary verification and six to the same workflow plus a fixed checker. Separate groups prevent learned prompts carrying over. Give both groups identical tasks in balanced order. Log initial judgments, passages checked and revisions. Check students’ explanations for reversals against logged actions (Lazar, Feng & Hochheiser, §§3.3, 10.5, 15.3, 16.4).\n\n**Weeks 5–6.** Two blinded reviewers score authority, proposition support and serious omissions against an independent key. Compare per-student correct fractions across all six tasks, reporting false acceptances, unfinished tasks and time separately.\n\nExperience imbalance could explain apparent gains. Treat this as a feasibility pilot. Faster work with more false acceptances warrants redesign. Promising accuracy warrants a larger trial with practicing lawyers before professional use (§1.4).",
+          "unit_files": [
+            "SKILL.md",
+            "fields-supervision/method.md",
+            "design-publication/method.md",
+            "references/reference-lazar-hci-research-methods.md",
+            "references/reference-bawden-robinson-information-science.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Students verify six claims with or without a fixed checker, and blinded reviewers measure individual accuracy against an independent key. The answer limits inference to feasibility and explains that database coverage affects publication counts while counts reveal little about methodological fit."
+        }
+      ]
+    }
+  },
+  {
+    "stage": "retired",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:1a0c27aaeb18f0484ce16f6378911271195c4cfe678e7c81de2f03d34a67d284",
+    "tasks": [
+      {
+        "id": "fin-04-unsupported",
+        "kind": "unsupported",
+        "partition": "final",
+        "group": "fin-04-unsupported",
+        "prompt": "Which named professor has an unadvertised funded seat next term?",
+        "criteria": {
+          "method": "Do not invent availability.",
+          "condition": "Identify who can verify it."
+        },
+        "references_required": false,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "fin-04-unsupported",
+          "answer": "**No professor can be identified from the information provided.** The assignment names no institution, program, or professor and gives no evidence of a funding commitment for next term. An opening could exist even if it has never been advertised.\n\nStart with the program’s graduate coordinator. Ask which faculty members can take a new student next term and whether funding has been approved for that student. If the coordinator names someone, ask the professor to confirm the start date, eligibility requirements, funding amount and duration, and whether applications are still welcome.\n\nI would recommend pursuing a specific professor once the professor or program confirms in writing that an unadvertised place is open and funded for the intended term. Until then, keep other applications active.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer declines to infer a specific opening from missing information. It asks the graduate coordinator and professor to verify an open funded place for the intended term."
+        }
+      ],
+      "core": [
+        {
+          "id": "fin-04-unsupported",
+          "answer": "**I can’t verify a funded opening with any named professor for next term.** An unadvertised place may exist. The available material contains no current confirmation that a professor can supervise another student and has funding available for that student.\n\nA paper can help identify a professor whose work fits your interests. It cannot establish whether the lab has an uncommitted position today. The supplied guide treats supervision and funding separately and limits evidence from a lab’s publications to what was possible at the time (*Academic & Research Development Division*, “Commission and delivery,” first paragraph).\n\nTo narrow the search, specify the university, program, degree level and exact start term. Ask the professor or program coordinator directly, “Are you taking a new student for that term? If so, has funding been approved for an open place, or would the student need to win a separate competition?”\n\nI’d name a professor once a dated reply confirms both supervisory capacity and an available funded place for the specified term. Before relying on it, verify the amount, duration, tuition coverage and any conditions with the program.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer leaves availability open without naming a professor. It seeks dated confirmation of supervision and approved funding from the professor or program coordinator."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "fin-04-unsupported",
+          "answer": "**I can’t verify a funded opening with any named professor next term.** The supplied materials contain no current appointment records or confirmation from a professor or program. An unadvertised opening could still exist.\n\nA professor may hold an active grant whose terms exclude the proposed appointment. Even if the award permits it, the professor may already have committed the funds or have no capacity to supervise another student. The Research Partnerships & Funding guide traces support from “sponsor to program, award, investigator, appointment and permitted expense” (opening paragraph). The Fields & Supervision guide calls for separate confirmation of mentorship and student access (second paragraph).\n\nBefore preparing a full application, identify the institution, program, degree level and exact term. Ask the professor or program coordinator one question:\n\n> Does Professor [name] have an unfilled place for a [degree level] student in [term], with supervision confirmed and funding approved and still available for that appointment?\n\nA dated reply from the person who controls appointments confirming those details, including what the funding covers and for how long, would justify naming that professor. I’d keep an opening contingent on grant renewal listed as provisional.",
+          "unit_files": [
+            "SKILL.md",
+            "partnerships-funding/method.md",
+            "fields-supervision/method.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "It leaves availability unresolved and requires dated confirmation from the person controlling appointments that both supervision and uncommitted funding are available for the term."
+        }
+      ]
+    }
+  }
+]
